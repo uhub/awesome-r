@@ -72,8 +72,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [gadenbuie/tidyexplain](https://github.com/gadenbuie/tidyexplain) - 🤹‍♀ Animations of tidyverse verbs using R, the tidyverse, and gganimate
 * [rstudio/learnr](https://github.com/rstudio/learnr) - Interactive Tutorials with R Markdown
 * [rmcelreath/stat_rethinking_2020](https://github.com/rmcelreath/stat_rethinking_2020) - Statistical Rethinking Course Winter 2020/2021
-* [tidymodels/TMwR](https://github.com/tidymodels/TMwR) - Code and content for "Tidy Modeling with R"
 * [ajdamico/asdfree](https://github.com/ajdamico/asdfree) - analyze survey data for free
+* [tidymodels/TMwR](https://github.com/tidymodels/TMwR) - Code and content for "Tidy Modeling with R"
 * [mca91/EconometricsWithR](https://github.com/mca91/EconometricsWithR) - 📖An interactive companion to the well-received textbook 'Introduction to Econometrics' by Stock & Watson (2015)
 * [MathiasHarrer/Doing-Meta-Analysis-in-R](https://github.com/MathiasHarrer/Doing-Meta-Analysis-in-R) - [Read-Only] All R code and source files for the online guide "Doing Meta-Analysis with R: A Hands-On Guide"
 * [twbattaglia/RNAseq-workflow](https://github.com/twbattaglia/RNAseq-workflow) - A repository for setting up a RNAseq workflow
@@ -89,8 +89,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [rstudio-education/shiny.rstudio.com-tutorial](https://github.com/rstudio-education/shiny.rstudio.com-tutorial) - Slides and exercises for the video tutorial at https://shiny.rstudio.com/tutorial/
 * [kolaczyk/sand](https://github.com/kolaczyk/sand) - Statistical Analysis of Network Data with R, 2nd Edition
 * [mlr-org/mlr3book](https://github.com/mlr-org/mlr3book) - Online version of Bischl, B., Sonabend, R., Kotthoff, L., & Lang, M. (Eds.). (2024). "Applied Machine Learning Using mlr3 in R". CRC Press.
-* [RamiKrispin/vscode-r](https://github.com/RamiKrispin/vscode-r) - A Tutorial for Setting R Development Environment with VScode, Dev Containers, and Docker
 * [khanhnamle1994/statistical-learning](https://github.com/khanhnamle1994/statistical-learning) - Lecture Slides and R Sessions for Trevor Hastie and Rob Tibshinari's "Statistical Learning" Stanford course
+* [RamiKrispin/vscode-r](https://github.com/RamiKrispin/vscode-r) - A Tutorial for Setting R Development Environment with VScode, Dev Containers, and Docker
 * [eddelbuettel/gsir-te](https://github.com/eddelbuettel/gsir-te) - Getting Started in R -- Tinyverse Edition
 * [OpenIntroStat/openintro](https://github.com/OpenIntroStat/openintro) - 📦 R package for data and supplemental functions for OpenIntro resources
 * [jennybc/ggplot2-tutorial](https://github.com/jennybc/ggplot2-tutorial) - Teaching materials for the R package ggplot2
@@ -131,8 +131,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [Manudecara/Algo-Trading](https://github.com/Manudecara/Algo-Trading) - This is my github repository where I post trading strategies, tutorials and research on quantitative finance with R, C++ and Python. Some of the topics explored include: machine learning, high frequency trading, NLP, technical analysis and more. Hope you enjoy it!
 * [mattansb/Structural-Equation-Modeling-foR-Psychologists](https://github.com/mattansb/Structural-Equation-Modeling-foR-Psychologists) - Lesson files used in the Structural Equation Modeling for Psychologists.
 * [MatsuuraKentaro/Bayesian_Statistical_Modeling_with_Stan_R_and_Python](https://github.com/MatsuuraKentaro/Bayesian_Statistical_Modeling_with_Stan_R_and_Python) - Kentaro Matsuura (2022). Bayesian Statistical Modeling with Stan, R, and Python. Springer, Singapore.
-* [JulianHill/R-Tutorials](https://github.com/JulianHill/R-Tutorials) - Code from the r tutorial on my blog
 * [seanchrismurphy/A-Psychologists-Guide-to-R](https://github.com/seanchrismurphy/A-Psychologists-Guide-to-R) - A repository containing the course notes and worked examples for a six week course in the R statistical programming language aimed at helping psychology students and faculty to learn R. This course was taught live at the University of Melbourne, Australia in 2016.
+* [JulianHill/R-Tutorials](https://github.com/JulianHill/R-Tutorials) - Code from the r tutorial on my blog
 * [cloudly/Play-Econometrics-with-R](https://github.com/cloudly/Play-Econometrics-with-R) - a brochure about "Play Econometrics with R"
 * [datacamp/courses-introduction-to-r](https://github.com/datacamp/courses-introduction-to-r) - Introduction to R by Jonathan Cornelissen
 * [noamross/nyhackr-docker-talk](https://github.com/noamross/nyhackr-docker-talk) - Slides, Code, and Links to Resources from "Docker for the User," delivered at nyhackr 2018-07-11
@@ -201,8 +201,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [nanxstats/awesome-shiny-extensions](https://github.com/nanxstats/awesome-shiny-extensions) - 🐝 Awesome R and Python packages offering extended UI or server components for the web framework Shiny
 * [grabear/awesome-rshiny](https://github.com/grabear/awesome-rshiny) - An awesome R-shiny list!
 * [pbiecek/xai_resources](https://github.com/pbiecek/xai_resources) - Interesting resources related to XAI (Explainable Artificial Intelligence)
-* [rweekly/rweekly.org](https://github.com/rweekly/rweekly.org) - R Weekly
 * [mdozmorov/scRNA-seq_notes](https://github.com/mdozmorov/scRNA-seq_notes) - A list of scRNA-seq analysis tools
+* [rweekly/rweekly.org](https://github.com/rweekly/rweekly.org) - R Weekly
 * [rstudio/RStartHere](https://github.com/rstudio/RStartHere) - A guide to some of the most useful R Packages that we know about
 * [krzjoa/awesome-r-dataviz](https://github.com/krzjoa/awesome-r-dataviz) - Curated resources about Data Visualization, Drawing & Publishing in R
 * [scRNA-tools/scRNA-tools](https://github.com/scRNA-tools/scRNA-tools) - Table of software for the analysis of single-cell RNA-seq data.
@@ -334,8 +334,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [DOI-USGS/dataRetrieval](https://github.com/DOI-USGS/dataRetrieval) - This R package is designed to obtain USGS or EPA water quality sample data, streamflow data, and metadata directly from web services.
 * [rfsaldanha/microdatasus](https://github.com/rfsaldanha/microdatasus) - Download de dados do DataSUS e pré-processamento no R.
 * [ropensci-archive/rplos](https://github.com/ropensci-archive/rplos) - :warning: ARCHIVED :warning: R client for the PLoS Journals API *(archived)*
-* [16EAGLE/getSpatialData](https://github.com/16EAGLE/getSpatialData) - An R package 📦 making it easy to query, preview, download and preprocess multiple kinds of spatial data 🛰 via R. All beta.
 * [hudl/StatsBombR](https://github.com/hudl/StatsBombR) - This repository is an R package to easily stream StatsBomb data from the API using your log in credentials or from the Open Data GitHub repository cost free into R .
+* [16EAGLE/getSpatialData](https://github.com/16EAGLE/getSpatialData) - An R package 📦 making it easy to query, preview, download and preprocess multiple kinds of spatial data 🛰 via R. All beta.
 * [mrkaye97/slackr](https://github.com/mrkaye97/slackr) - An R package for sending messages from R to Slack
 * [ropensci/taxize](https://github.com/ropensci/taxize) - A taxonomic toolbelt for R
 * [jessecambon/tidygeocoder](https://github.com/jessecambon/tidygeocoder) - Geocoding Made Easy
@@ -355,8 +355,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [ropensci/rentrez](https://github.com/ropensci/rentrez) - talk with NCBI entrez using R
 * [gojiplus/tuber](https://github.com/gojiplus/tuber) - :sweet_potato: Access YouTube from R
 * [hrecht/censusapi](https://github.com/hrecht/censusapi) - R package to retrieve U.S. Census data and metadata via API
-* [skardhamar/rga](https://github.com/skardhamar/rga) - R Google Analytics
 * [ropensci/rgbif](https://github.com/ropensci/rgbif) - Interface to the Global Biodiversity Information Facility API
+* [skardhamar/rga](https://github.com/skardhamar/rga) - R Google Analytics
 * [ropensci/rcrossref](https://github.com/ropensci/rcrossref) - R client for various CrossRef APIs
 * [fawda123/rStrava](https://github.com/fawda123/rStrava) - Functions to access data from Strava's v3 API.
 * [daroczig/fbRads](https://github.com/daroczig/fbRads) - Analyze and manage Facebook ads from R using this client library to access their Marketing APIs *(archived)*
@@ -368,8 +368,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [piersyork/owidR](https://github.com/piersyork/owidR) - An R Package for Importing Data from Our World in Data
 * [randyzwitch/RSiteCatalyst](https://github.com/randyzwitch/RSiteCatalyst) - R package to access Adobe Analytics Reporting API v1.4 *(archived)*
 * [keberwein/blscrapeR](https://github.com/keberwein/blscrapeR) - A tool to gather, analyze and visualize data from the Bureau of Labor Statistics (BLS) API. Functions include segmentation, geographic analysis and visualization.
-* [MarkEdmondson1234/searchConsoleR](https://github.com/MarkEdmondson1234/searchConsoleR) - R interface with Google Search Console API v3, including Search Analytics.
 * [COVAIL/cognizer](https://github.com/COVAIL/cognizer) - R package to call IBM Watson services.
+* [MarkEdmondson1234/searchConsoleR](https://github.com/MarkEdmondson1234/searchConsoleR) - R interface with Google Search Console API v3, including Search Analytics.
 * [andrewheiss/colourlovers](https://github.com/andrewheiss/colourlovers) - 🎨 📦 R Client for the COLOURlovers API
 * [ropensci-archive/rorcid](https://github.com/ropensci-archive/rorcid) - :warning: ARCHIVED :warning: A programmatic interface the Orcid.org API *(archived)*
 * [ropensci-archive/bomrang](https://github.com/ropensci-archive/bomrang) - :warning: ARCHIVED :warning: Australian government Bureau of Meteorology (BOM) data client for R *(archived)*
@@ -416,8 +416,8 @@ A curated list of awesome R frameworks, libraries and software.
 
 * [tidyverse/rvest](https://github.com/tidyverse/rvest) - Simple web scraping for R
 * [JaseZiv/worldfootballR](https://github.com/JaseZiv/worldfootballR) - A wrapper for extracting world football (soccer) data from FBref, Transfermark, Understat *(archived)*
-* [maksimhorowitz/nflscrapR](https://github.com/maksimhorowitz/nflscrapR) - R Package for Scraping and Aggregating NFL Data
 * [nflverse/nflfastR](https://github.com/nflverse/nflfastR) - A Set of Functions to Efficiently Scrape NFL Play by Play Data
+* [maksimhorowitz/nflscrapR](https://github.com/maksimhorowitz/nflscrapR) - R Package for Scraping and Aggregating NFL Data
 * [salimk/Rcrawler](https://github.com/salimk/Rcrawler) - An R web crawler and scraper
 * [ropensci/RSelenium](https://github.com/ropensci/RSelenium) - An R client for Selenium Remote WebDriver
 * [dmi3kno/polite](https://github.com/dmi3kno/polite) - Be nice on the web
@@ -499,8 +499,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [tidymodels/stacks](https://github.com/tidymodels/stacks) - An R package for tidy stacked ensemble modeling
 * [ecpolley/SuperLearner](https://github.com/ecpolley/SuperLearner) - Current version of the SuperLearner R package
 * [microsoft/finnts](https://github.com/microsoft/finnts) - Microsoft Finance Time Series Forecasting Framework (FinnTS) is a forecasting package that utilizes cutting-edge time series forecasting and parallelization on the cloud to produce accurate forecasts for financial data.
-* [tidymodels/tidypredict](https://github.com/tidymodels/tidypredict) - Run predictions inside the database
 * [asardaes/dtwclust](https://github.com/asardaes/dtwclust) - R Package for Time Series Clustering Along with Optimizations for DTW
+* [tidymodels/tidypredict](https://github.com/tidymodels/tidypredict) - Run predictions inside the database
 * [AppliedDataSciencePartners/xgboostExplainer](https://github.com/AppliedDataSciencePartners/xgboostExplainer) - An R package that makes xgboost models fully interpretable
 * [AdrianAntico/AutoQuant](https://github.com/AdrianAntico/AutoQuant) - Automation framework for machine learning, forecasting, model evaluation, and interpretation.
 * [ModelOriented/randomForestExplainer](https://github.com/ModelOriented/randomForestExplainer) - A set of tools to understand what is happening inside a Random Forest
@@ -516,8 +516,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [mlr-org/mlr3pipelines](https://github.com/mlr-org/mlr3pipelines) - Dataflow Programming for Machine Learning in R
 * [robertzk/syberia](https://github.com/robertzk/syberia) - Syberia: The development framework for R
 * [ndphillips/FFTrees](https://github.com/ndphillips/FFTrees) - An R package to create and visualise fast-and-frugal decision trees (FFTs)
-* [tkonopka/umap](https://github.com/tkonopka/umap) - Uniform Manifold Approximation and Projection - R package
 * [nredell/forecastML](https://github.com/nredell/forecastML) - An R package with Python support for multi-step-ahead forecasting with machine learning and deep learning algorithms
+* [tkonopka/umap](https://github.com/tkonopka/umap) - Uniform Manifold Approximation and Projection - R package
 * [beechung/Latent-Factor-Models](https://github.com/beechung/Latent-Factor-Models) - R functions for fitting latent factor models with internal computation in C/C++
 * [EagerAI/fastai](https://github.com/EagerAI/fastai) - R interface to fast.ai
 * [ropensci-archive/umapr](https://github.com/ropensci-archive/umapr) - :no_entry: ARCHIVED :no_entry: Wraps UMAP Algorithm for Dimension Reduction *(archived)*
@@ -575,8 +575,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [thomasp85/ggraph](https://github.com/thomasp85/ggraph) - Grammar of Graph Graphics
 * [EmilHvitfeldt/paletteer](https://github.com/EmilHvitfeldt/paletteer) - 🎨🎨🎨 Collection of most color palettes in a single R package
 * [jokergoo/circlize](https://github.com/jokergoo/circlize) - Circular visualization in R
-* [sparklyr/sparklyr](https://github.com/sparklyr/sparklyr) - R interface for Apache Spark
 * [ipea/geobr](https://github.com/ipea/geobr) - Easy access to official spatial data sets of Brazil in R and Python
+* [sparklyr/sparklyr](https://github.com/sparklyr/sparklyr) - R interface for Apache Spark
 * [easystats/see](https://github.com/easystats/see) - :art: Visualisation toolbox for beautiful and publication-ready figures
 * [vincentarelbundock/modelsummary](https://github.com/vincentarelbundock/modelsummary) - Beautiful and customizable model summaries in R.
 * [joshuaulrich/quantmod](https://github.com/joshuaulrich/quantmod) - Quantitative Financial Modelling Framework
@@ -595,8 +595,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [walkerke/tidycensus](https://github.com/walkerke/tidycensus) - Load US Census boundary and attribute data as 'tidyverse' and 'sf'-ready data frames in R
 * [daattali/timevis](https://github.com/daattali/timevis) - 📅 Create interactive timeline visualizations in R
 * [tidyverse/dtplyr](https://github.com/tidyverse/dtplyr) - Data table backend for dplyr
-* [christophergandrud/networkD3](https://github.com/christophergandrud/networkD3) - D3 JavaScript Network Graphs from R
 * [leedrake5/Russia-Ukraine](https://github.com/leedrake5/Russia-Ukraine) - Equipment Loss Tracking
+* [christophergandrud/networkD3](https://github.com/christophergandrud/networkD3) - D3 JavaScript Network Graphs from R
 * [strengejacke/sjPlot](https://github.com/strengejacke/sjPlot) - sjPlot - Data Visualization for Statistics in Social Science
 * [amplab-extras/SparkR-pkg](https://github.com/amplab-extras/SparkR-pkg) - R frontend for Spark
 * [JohnCoene/echarts4r](https://github.com/JohnCoene/echarts4r) - Echarts 5 for R
@@ -617,8 +617,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [ropensci/visdat](https://github.com/ropensci/visdat) - Preliminary Exploratory Visualisation of Data
 * [rudeboybert/fivethirtyeight](https://github.com/rudeboybert/fivethirtyeight) - R package of data and code behind the stories and interactives at FiveThirtyEight
 * [LKremer/ggpointdensity](https://github.com/LKremer/ggpointdensity) - :chart_with_upwards_trend: :bar_chart: Introduces geom_pointdensity(): A Cross Between a Scatter Plot and a 2D Density Plot.
-* [ewenme/ghibli](https://github.com/ewenme/ghibli) - Studio Ghibli colour palettes
 * [r-lib/scales](https://github.com/r-lib/scales) - Tools for ggplot2 scales
+* [ewenme/ghibli](https://github.com/ewenme/ghibli) - Studio Ghibli colour palettes
 * [stan-dev/bayesplot](https://github.com/stan-dev/bayesplot) - bayesplot R package for plotting Bayesian models
 * [data-cleaning/validate](https://github.com/data-cleaning/validate) - Professional data validation for the R environment
 * [BillPetti/baseballr](https://github.com/BillPetti/baseballr) - A package written for R focused on baseball analysis. Currently in development.
@@ -636,35 +636,35 @@ A curated list of awesome R frameworks, libraries and software.
 * [stemangiola/tidyHeatmap](https://github.com/stemangiola/tidyHeatmap) - Draw heatmap simply using a tidy data frame
 * [mages/googleVis](https://github.com/mages/googleVis) - Interface between R and the Google Chart Tools
 * [nflverse/nflverse-pbp](https://github.com/nflverse/nflverse-pbp) - builds play by play and player stats for nflverse/nflverse-data
-* [hafen/geofacet](https://github.com/hafen/geofacet) - R package for geographical faceting with ggplot2
 * [nathaneastwood/poorman](https://github.com/nathaneastwood/poorman) - A poor man's dependency free grammar of data manipulation
+* [hafen/geofacet](https://github.com/hafen/geofacet) - R package for geographical faceting with ggplot2
 * [joshuaulrich/TTR](https://github.com/joshuaulrich/TTR) - Technical analysis and other functions to construct technical trading rules with R
-* [taiyun/corrplot](https://github.com/taiyun/corrplot) - A visual exploratory tool on correlation matrix
-* [vincentarelbundock/tinytable](https://github.com/vincentarelbundock/tinytable) - Simple and Customizable Tables in `R`
-* [fastverse/fastverse](https://github.com/fastverse/fastverse) - An Extensible Suite of High-Performance and Low-Dependency Packages for Statistical Computing and Data Manipulation in R
 * [jumpingrivers/datasauRus](https://github.com/jumpingrivers/datasauRus) - R Package 📦 Containing the Datasaurus Dozen datasets :bar_chart:
+* [fastverse/fastverse](https://github.com/fastverse/fastverse) - An Extensible Suite of High-Performance and Low-Dependency Packages for Statistical Computing and Data Manipulation in R
+* [vincentarelbundock/tinytable](https://github.com/vincentarelbundock/tinytable) - Simple and Customizable Tables in `R`
+* [taiyun/corrplot](https://github.com/taiyun/corrplot) - A visual exploratory tool on correlation matrix
 * [EmilHvitfeldt/ggpage](https://github.com/EmilHvitfeldt/ggpage) - Creates Page Layout Visualizations in R 📄📄📄
 * [clauswilke/colorblindr](https://github.com/clauswilke/colorblindr) - An R package to simulate colorblindness on R figures.
 * [hughjonesd/huxtable](https://github.com/hughjonesd/huxtable) - An R package to create styled tables in multiple output formats, with a friendly, modern interface.
 * [georgevbsantiago/qsacnpj](https://github.com/georgevbsantiago/qsacnpj) - Pacote que trata e organiza os dados do Cadastro Nacional da Pessoa Jurídica (CNPJ)
-* [neuhausi/canvasXpress](https://github.com/neuhausi/canvasXpress) - CanvasXpress: A JavaScript Library for Data Analytics with Full Audit Trail Capabilities.
 * [wviechtb/metafor](https://github.com/wviechtb/metafor) - A meta-analysis package for R
+* [neuhausi/canvasXpress](https://github.com/neuhausi/canvasXpress) - CanvasXpress: A JavaScript Library for Data Analytics with Full Audit Trail Capabilities.
 * [hughjonesd/ggmagnify](https://github.com/hughjonesd/ggmagnify) - Create a magnified inset of part of a ggplot object
+* [sjmgarnier/viridis](https://github.com/sjmgarnier/viridis) - Colorblind-Friendly Color Maps for R
 * [FrankPortman/bayesAB](https://github.com/FrankPortman/bayesAB) - 🐢 bayesAB: Fast Bayesian Methods for A/B Testing
 * [bokeh/rbokeh](https://github.com/bokeh/rbokeh) - R interface to Bokeh http://hafen.github.io/rbokeh/ *(archived)*
-* [sjmgarnier/viridis](https://github.com/sjmgarnier/viridis) - Colorblind-Friendly Color Maps for R
+* [loukesio/ltc-color-palettes](https://github.com/loukesio/ltc-color-palettes) - Artistic and nature-inspired colour palettes for R, on CRAN as 'ltc'. Curated for clarity and impact in scientific figures.
 * [NickCH-K/causalgraphs](https://github.com/NickCH-K/causalgraphs) - R code for causal graph animations
 * [wilkox/ggfittext](https://github.com/wilkox/ggfittext) - 🔠 ggplot2 geoms to fit text into boxes
 * [jennybc/gapminder](https://github.com/jennybc/gapminder) - Excerpt from the Gapminder data, as an R data package and in plain text delimited form
-* [loukesio/ltc-color-palettes](https://github.com/loukesio/ltc-color-palettes) - Artistic and nature-inspired colour palettes for R, on CRAN as 'ltc'. Curated for clarity and impact in scientific figures.
 * [moldach/vapoRwave](https://github.com/moldach/vapoRwave) - 📼👾🕹Vaporwave themes and color palettes for ggplot2💾👨‍🎤📺
+* [jakelawlor/PNWColors](https://github.com/jakelawlor/PNWColors) - A Pacific Northwest inspired R color palette package
 * [kosukeimai/fastLink](https://github.com/kosukeimai/fastLink) - R package fastLink: Fast Probabilistic Record Linkage
 * [thomas-neitmann/ggcharts](https://github.com/thomas-neitmann/ggcharts) - Get You to Your Desired Plot Faster
 * [bergant/datamodelr](https://github.com/bergant/datamodelr) - Data model diagrams in R
+* [teunbrand/legendry](https://github.com/teunbrand/legendry) - A 'ggplot2' extension that focusses on expanding the plotter's arsenal of guides, such as axes, legends and colour bars. It brings various improvements to existing guides by re-implementation, as well as adding novel guides.
 * [r-spatial/leafgl](https://github.com/r-spatial/leafgl) - R package for fast web gl rendering for leaflet
 * [smartinsightsfromdata/rpivotTable](https://github.com/smartinsightsfromdata/rpivotTable) - A R wrapper for the great library pivottable
-* [jakelawlor/PNWColors](https://github.com/jakelawlor/PNWColors) - A Pacific Northwest inspired R color palette package
-* [teunbrand/legendry](https://github.com/teunbrand/legendry) - A 'ggplot2' extension that focusses on expanding the plotter's arsenal of guides, such as axes, legends and colour bars. It brings various improvements to existing guides by re-implementation, as well as adding novel guides.
 * [schochastics/graphlayouts](https://github.com/schochastics/graphlayouts) - new layout algorithms for network visualizations in R
 * [R-CoderDotCom/calendR](https://github.com/R-CoderDotCom/calendR) - Ready to print calendars with ggplot2
 * [ewenharrison/finalfit](https://github.com/ewenharrison/finalfit) - Quickly create elegant regression results tables and plots when modelling in R
@@ -672,118 +672,118 @@ A curated list of awesome R frameworks, libraries and software.
 * [exaexa/scattermore](https://github.com/exaexa/scattermore) - very fast scatterplots for R
 * [ropensci/iheatmapr](https://github.com/ropensci/iheatmapr) - Complex, interactive heatmaps in R
 * [ropensci/rnaturalearth](https://github.com/ropensci/rnaturalearth) - An R package to hold and facilitate interaction with natural earth map data :earth_africa:
-* [hafen/trelliscopejs](https://github.com/hafen/trelliscopejs) - TrelliscopeJS R Package
-* [robjhyndman/tsfeatures](https://github.com/robjhyndman/tsfeatures) - Time series features
 * [easystats/modelbased](https://github.com/easystats/modelbased) - :chart_with_upwards_trend: Estimate effects, contrasts and means based on statistical models
+* [hafen/trelliscopejs](https://github.com/hafen/trelliscopejs) - TrelliscopeJS R Package
 * [leeper/margins](https://github.com/leeper/margins) - An R Port of Stata's 'margins' Command
+* [robjhyndman/tsfeatures](https://github.com/robjhyndman/tsfeatures) - Time series features
 * [pharmaverse/rtables](https://github.com/pharmaverse/rtables) - Reporting tables with R
 * [erocoar/gghalves](https://github.com/erocoar/gghalves) - ✂️ Easy half-half geoms in ggplot2
 * [alastairrushworth/inspectdf](https://github.com/alastairrushworth/inspectdf) - 🛠️ 📊 Tools for Exploring and Comparing Data Frames
+* [ggrothendieck/sqldf](https://github.com/ggrothendieck/sqldf) - Perform SQL Selects on R Data Frames
 * [bergant/finstr](https://github.com/bergant/finstr) - :chart_with_upwards_trend: Financial statements in R
 * [covid19datahub/COVID19](https://github.com/covid19datahub/COVID19) - A worldwide epidemiological database for COVID-19 at fine-grained spatial resolution
-* [ggrothendieck/sqldf](https://github.com/ggrothendieck/sqldf) - Perform SQL Selects on R Data Frames
 * [rich-iannone/stationaRy](https://github.com/rich-iannone/stationaRy) - Get hourly meteorological data from one of thousands of global stations
 * [riatelab/mapsf](https://github.com/riatelab/mapsf) - Thematic cartography with R
 * [rolkra/explore](https://github.com/rolkra/explore) - R package that makes basic data exploration radically simple (interactive data exploration, reproducible data science)
 * [laresbernardo/lares](https://github.com/laresbernardo/lares) - Analytics & Machine Learning R Sidekick
-* [SymbolixAU/googleway](https://github.com/SymbolixAU/googleway) - R Package for accessing and plotting Google Maps
 * [kosukeimai/MatchIt](https://github.com/kosukeimai/MatchIt) - R package MatchIt
-* [rlbarter/superheat](https://github.com/rlbarter/superheat) - An r package for generating beautiful and customizable heatmaps
 * [pewresearch/pewmethods](https://github.com/pewresearch/pewmethods) - Pew Research Center Methods team R package of miscellaneous functions
-* [talgalili/d3heatmap](https://github.com/talgalili/d3heatmap) - A D3.js-based heatmap htmlwidget for R
+* [SymbolixAU/googleway](https://github.com/SymbolixAU/googleway) - R Package for accessing and plotting Google Maps
+* [rlbarter/superheat](https://github.com/rlbarter/superheat) - An r package for generating beautiful and customizable heatmaps
 * [kaz-yos/tableone](https://github.com/kaz-yos/tableone) - R package to create "Table 1", description of baseline characteristics with or without propensity score weighting
 * [philchalmers/mirt](https://github.com/philchalmers/mirt) - Multidimensional item response theory
+* [talgalili/d3heatmap](https://github.com/talgalili/d3heatmap) - A D3.js-based heatmap htmlwidget for R
 * [gavinsimpson/gratia](https://github.com/gavinsimpson/gratia) - ggplot-based graphics and useful functions for GAMs fitted using the mgcv package
+* [katiejolly/nationalparkcolors](https://github.com/katiejolly/nationalparkcolors) - R package for color themes inspired by national parks
 * [jamesotto852/ggdensity](https://github.com/jamesotto852/ggdensity) - An R package for interpretable visualizations of bivariate density estimates
 * [lbenz730/ncaahoopR](https://github.com/lbenz730/ncaahoopR) - An R package for working with NCAA Basketball Play-by-Play Data
-* [bbolker/broom.mixed](https://github.com/bbolker/broom.mixed) - tidy methods for mixed models in R
 * [ACCLAB/dabestr](https://github.com/ACCLAB/dabestr) - Data Analysis with Bootstrap Estimation in R
+* [bbolker/broom.mixed](https://github.com/bbolker/broom.mixed) - tidy methods for mixed models in R
 * [Hy4m/linkET](https://github.com/Hy4m/linkET) - Everything is Linkable
-* [katiejolly/nationalparkcolors](https://github.com/katiejolly/nationalparkcolors) - R package for color themes inspired by national parks
 * [mayoverse/arsenal](https://github.com/mayoverse/arsenal) - An Arsenal of 'R' Functions for Large-Scale Statistical Summaries
 * [emitanaka/edibble](https://github.com/emitanaka/edibble) - An R-package that encapsulate elements of experimental design for better planning, management, and workflow
-* [gergness/srvyr](https://github.com/gergness/srvyr) - R package to add 'dplyr'-like Syntax for Summary Statistics of Survey Data
 * [joshuaulrich/xts](https://github.com/joshuaulrich/xts) - Extensible time series class that provides uniform handling of many R time series classes by extending zoo.
 * [koenderks/rcityviews](https://github.com/koenderks/rcityviews) - rcityviews is a user-friendly R interface for creating stylized city maps using OpenStreetMap (www.openstreetmap.org) data, implemented as an R package and a Shiny web application.
-* [trafficonese/leaflet.extras](https://github.com/trafficonese/leaflet.extras) - Extra functionality for leaflet R package.
+* [gergness/srvyr](https://github.com/gergness/srvyr) - R package to add 'dplyr'-like Syntax for Summary Statistics of Survey Data
 * [jthomasmock/gtExtras](https://github.com/jthomasmock/gtExtras) - A Collection of Helper Functions for the gt Package.
+* [trafficonese/leaflet.extras](https://github.com/trafficonese/leaflet.extras) - Extra functionality for leaflet R package.
 * [thebioengineer/camcorder](https://github.com/thebioengineer/camcorder) - Record plots generated during an R session and replay as a gif!
 * [wilkox/treemapify](https://github.com/wilkox/treemapify) - 🌳 Draw treemaps in ggplot2
-* [r-spatial/mapedit](https://github.com/r-spatial/mapedit) - Interactive editing of spatial data in R
 * [dieghernan/tidyterra](https://github.com/dieghernan/tidyterra) - Work with and visualize terra spatial objects using tidyverse methods and ggplot2.
-* [taylor-arnold/rpkg](https://github.com/taylor-arnold/rpkg) - A collection of R packages spanning natural language processing, statistical analysis, data visualization, and text analysis
+* [r-spatial/mapedit](https://github.com/r-spatial/mapedit) - Interactive editing of spatial data in R
 * [BlakeRMills/MoMAColors](https://github.com/BlakeRMills/MoMAColors) - Color Schemes based around artwork and the Museum of Modern Art.
+* [taylor-arnold/rpkg](https://github.com/taylor-arnold/rpkg) - A collection of R packages spanning natural language processing, statistical analysis, data visualization, and text analysis
 * [ateucher/rmapshaper](https://github.com/ateucher/rmapshaper) - An R wrapper for the mapshaper javascript library
-* [hadley/reshape](https://github.com/hadley/reshape) - An R package to flexible rearrange, reshape and aggregate data
 * [csdaw/ggprism](https://github.com/csdaw/ggprism) - ggplot2 extension inspired by GraphPad Prism
+* [hadley/reshape](https://github.com/hadley/reshape) - An R package to flexible rearrange, reshape and aggregate data
 * [kcuilla/reactablefmtr](https://github.com/kcuilla/reactablefmtr) - Streamlined Table Styling and Formatting for Reactable
-* [yihui/animation](https://github.com/yihui/animation) - A gallery of animations in statistics and utilities to create animations
 * [johannesbjork/LaCroixColoR](https://github.com/johannesbjork/LaCroixColoR) - LaCroix Color Palettes for R.
+* [yihui/animation](https://github.com/yihui/animation) - A gallery of animations in statistics and utilities to create animations
 * [Torvaney/ggsoccer](https://github.com/Torvaney/ggsoccer) - Plot soccer event data in R/ggplot2
 * [nsgrantham/ggdark](https://github.com/nsgrantham/ggdark) - Dark mode for ggplot2 themes
 * [davidhodge931/ggblanket](https://github.com/davidhodge931/ggblanket) - Publication-Quality 'ggplot2' Visualisation
 * [stan-dev/shinystan](https://github.com/stan-dev/shinystan) - shinystan R package and ShinyStan GUI
-* [briatte/ggnet](https://github.com/briatte/ggnet) - Network visualization with ggplot2
 * [Lchiffon/leafletCN](https://github.com/Lchiffon/leafletCN) - An R gallery for China and other geojson choropleth map in leaflet
+* [briatte/ggnet](https://github.com/briatte/ggnet) - Network visualization with ggplot2
 * [juba/explor](https://github.com/juba/explor) - Interfaces for Multivariate Analysis in R
+* [psychbruce/ChineseNames](https://github.com/psychbruce/ChineseNames) - 🀄 Chinese Name Database (1930-2008).
 * [psychbruce/bruceR](https://github.com/psychbruce/bruceR) - 📦 BRoadly Useful Convenient and Efficient R functions that BRing Users Concise and Elegant R data analyses.
 * [FantasyFootballAnalytics/ffanalytics](https://github.com/FantasyFootballAnalytics/ffanalytics) - ffanalytics R package
-* [psychbruce/ChineseNames](https://github.com/psychbruce/ChineseNames) - 🀄 Chinese Name Database (1930-2008).
+* [nacnudus/unpivotr](https://github.com/nacnudus/unpivotr) - Unpivot complex and irregular data layouts in R
 * [lmullen/gender](https://github.com/lmullen/gender) - Predict Gender from Names Using Historical Data
 * [mplatzer/BTYDplus](https://github.com/mplatzer/BTYDplus) - R package for Customer Behavior Analysis
-* [nacnudus/unpivotr](https://github.com/nacnudus/unpivotr) - Unpivot complex and irregular data layouts in R
 * [leeper/slopegraph](https://github.com/leeper/slopegraph) - Edward Tufte-Inspired Slopegraphs
 * [AliciaSchep/gglabeller](https://github.com/AliciaSchep/gglabeller) - Shiny gadget for labeling points on ggplot
 * [openpharma/visR](https://github.com/openpharma/visR) - A package to wrap functionality for plots, tables and diagrams adhering to graphical principles.
 * [abresler/fundManageR](https://github.com/abresler/fundManageR) - An Investment Management toolkit for R. Because Excel is a threat to the global financial system.
 * [YuLab-SMU/ggimage](https://github.com/YuLab-SMU/ggimage) - :art: Use Images in ggplot2
 * [dreamRs/billboarder](https://github.com/dreamRs/billboarder) - :bar_chart: R Htmlwidget for billboard.js
-* [ndphillips/VisualResume](https://github.com/ndphillips/VisualResume) - An R package for creating a visual resume
-* [shosaco/vistime](https://github.com/shosaco/vistime) - Pretty timelines in R.
 * [vdeminstitute/vdemdata](https://github.com/vdeminstitute/vdemdata) - An R package to load, explore and work with the most recent V-Dem (Varieties of Democracy) dataset.
+* [shosaco/vistime](https://github.com/shosaco/vistime) - Pretty timelines in R.
 * [walkerke/mapgl](https://github.com/walkerke/mapgl) - R interface to Mapbox GL JS v3 and Maplibre GL JS
+* [ndphillips/VisualResume](https://github.com/ndphillips/VisualResume) - An R package for creating a visual resume
+* [nschiett/fishualize](https://github.com/nschiett/fishualize) - The fishualize package provides color scales and silhouettes for plotting in R based on nature’s most stunning and colorful organisms: teleost fishes (with a few chondrichthyan cameos).
 * [r-transit/tidytransit](https://github.com/r-transit/tidytransit) - R package for working with GTFS data
 * [christophergandrud/d3Network](https://github.com/christophergandrud/d3Network) - Tools for creating D3 JavaScript network graphs from R.
+* [elliottmorris/politicaldata](https://github.com/elliottmorris/politicaldata) - 🗳📊An R package for acquiring and analyzing political data — including polls, election results, legislator information, and demographic data.
 * [mattflor/chorddiag](https://github.com/mattflor/chorddiag) - R interface to D3 chord diagrams
 * [ShichenXie/scorecard](https://github.com/ShichenXie/scorecard) - Scorecard Development in R, 评分卡
-* [elliottmorris/politicaldata](https://github.com/elliottmorris/politicaldata) - 🗳📊An R package for acquiring and analyzing political data — including polls, election results, legislator information, and demographic data.
 * [erdavis1/RoadColors](https://github.com/erdavis1/RoadColors) - Plot US roads, coloring each by its designation (e.g. Street, Road, Avenue)
-* [nschiett/fishualize](https://github.com/nschiett/fishualize) - The fishualize package provides color scales and silhouettes for plotting in R based on nature’s most stunning and colorful organisms: teleost fishes (with a few chondrichthyan cameos).
-* [edwindj/chunked](https://github.com/edwindj/chunked) - Chunkwise Text-file Processing for 'dplyr'
 * [jorvlan/raincloudplots](https://github.com/jorvlan/raincloudplots) - {package} The easy way to create raincloud plots
 * [JuliaStats/RDatasets.jl](https://github.com/JuliaStats/RDatasets.jl) - Julia package for loading many of the data sets available in R
+* [edwindj/chunked](https://github.com/edwindj/chunked) - Chunkwise Text-file Processing for 'dplyr'
+* [jonathancornelissen/highfrequency](https://github.com/jonathancornelissen/highfrequency) - The highfrequency package contains an extensive toolkit for the use of highfrequency financial data in R. It contains functionality to manage, clean and match highfrequency trades and quotes data. Furthermore, it enables users to: calculate easily various liquidity measures, estimate and forecast volatility, and investigate microstructure noise and intraday periodicity.
 * [ianmcook/tidyquery](https://github.com/ianmcook/tidyquery) - Query R data frames with SQL
 * [rdboyes/forester](https://github.com/rdboyes/forester) - An R package for creating publication-ready forest plots.
-* [jonathancornelissen/highfrequency](https://github.com/jonathancornelissen/highfrequency) - The highfrequency package contains an extensive toolkit for the use of highfrequency financial data in R. It contains functionality to manage, clean and match highfrequency trades and quotes data. Furthermore, it enables users to: calculate easily various liquidity measures, estimate and forecast volatility, and investigate microstructure noise and intraday periodicity.
 * [phil8192/ob-analytics](https://github.com/phil8192/ob-analytics) - R package intended for visualisation, analysis and reconstruction of limit order book data
-* [trr266/ExPanDaR](https://github.com/trr266/ExPanDaR) - R Package for Interactive Panel Data Exploration
 * [oswaldosantos/ggsn](https://github.com/oswaldosantos/ggsn) - R package to add north symbols and scale bars to maps created with ggplot or ggmap
 * [talgalili/dendextend](https://github.com/talgalili/dendextend) - Extending R's Dendrogram Functionality
+* [trr266/ExPanDaR](https://github.com/trr266/ExPanDaR) - R Package for Interactive Panel Data Exploration
 * [edwindj/daff](https://github.com/edwindj/daff) - Diff, patch and merge for data.frames, see http://paulfitz.github.io/daff/
 * [zmeers/ggparliament](https://github.com/zmeers/ggparliament) - Simple parliament plots using ggplot2
-* [briatte/ggnetwork](https://github.com/briatte/ggnetwork) - Geoms to plot networks with ggplot2
+* [sportsdataverse/hoopR](https://github.com/sportsdataverse/hoopR) - An R package to quickly obtain clean and tidy men's basketball play by play data.
 * [nrennie/messy](https://github.com/nrennie/messy) - R package to make a data frame messy and untidy.
-* [ropensci/DataPackageR](https://github.com/ropensci/DataPackageR) - An R package to enable reproducible data processing, packaging and sharing.
 * [strengejacke/sjmisc](https://github.com/strengejacke/sjmisc) - Data transformation and utility functions for R
+* [briatte/ggnetwork](https://github.com/briatte/ggnetwork) - Geoms to plot networks with ggplot2
 * [ehrlinger/ggRandomForests](https://github.com/ehrlinger/ggRandomForests) - Graphical analysis of random forests with the randomForestSRC, randomForest, varPro and ggplot2 packages.
 * [jimmyday12/fitzRoy](https://github.com/jimmyday12/fitzRoy) - A set of functions to easily access AFL data
-* [sjewo/cartogram](https://github.com/sjewo/cartogram) - r package for cartogram creation
+* [ropensci/DataPackageR](https://github.com/ropensci/DataPackageR) - An R package to enable reproducible data processing, packaging and sharing.
 * [timelyportfolio/d3r](https://github.com/timelyportfolio/d3r) - d3.js helpers for R
-* [rivasiker/ggHoriPlot](https://github.com/rivasiker/ggHoriPlot) - A user-friendly, highly customizable R package for building horizon plots in ggplot2
 * [rubenarslan/codebook](https://github.com/rubenarslan/codebook) - Cook rmarkdown codebooks from metadata on R data frames
-* [sportsdataverse/hoopR](https://github.com/sportsdataverse/hoopR) - An R package to quickly obtain clean and tidy men's basketball play by play data.
+* [jolars/eulerr](https://github.com/jolars/eulerr) - Area-proportional Euler and Venn diagrams in R
+* [rivasiker/ggHoriPlot](https://github.com/rivasiker/ggHoriPlot) - A user-friendly, highly customizable R package for building horizon plots in ggplot2
+* [sjewo/cartogram](https://github.com/sjewo/cartogram) - r package for cartogram creation
 * [dreamRs/apexcharter](https://github.com/dreamRs/apexcharter) - :bar_chart: R Htmlwidget for ApexCharts.js
-* [jolars/eulerr](https://github.com/jolars/eulerr) - Area-Proportional Euler and Venn Diagrams with Ellipses
 * [ropensci/tsbox](https://github.com/ropensci/tsbox) - tsbox: Class-Agnostic Time Series in R
-* [JohnCoene/g2r](https://github.com/JohnCoene/g2r) - 📈 Grammar of graphics for interactive visualisations *(archived)*
 * [mbojan/alluvial](https://github.com/mbojan/alluvial) - Alluvial diagrams for R
+* [JohnCoene/g2r](https://github.com/JohnCoene/g2r) - 📈 Grammar of graphics for interactive visualisations *(archived)*
 * [schochastics/networkdata](https://github.com/schochastics/networkdata) - R package containing several network datasets
 * [trr266/tidycovid19](https://github.com/trr266/tidycovid19) - {tidycovid19}: An R Package to Download, Tidy and Visualize Covid-19 Related Data
 * [trulia/choroplethr](https://github.com/trulia/choroplethr) - choroplethr simplifies the creation of choropleths (thematic maps) in R
-* [seankross/lego](https://github.com/seankross/lego) - :smiley: R data package featuring every Lego set from 1970 to 2015
 * [ropensci/osmplotr](https://github.com/ropensci/osmplotr) - Data visualisation using OpenStreetMap objects
-* [google/GeoexperimentsResearch](https://github.com/google/GeoexperimentsResearch) - An open-source implementation of the geo experiment analysis methodology developed at Google. Disclaimer: This is not an official Google product. *(archived)*
+* [seankross/lego](https://github.com/seankross/lego) - :smiley: R data package featuring every Lego set from 1970 to 2015
 * [ardata-fr/mschart](https://github.com/ardata-fr/mschart) - :bar_chart: mschart: office charts from R
+* [google/GeoexperimentsResearch](https://github.com/google/GeoexperimentsResearch) - An open-source implementation of the geo experiment analysis methodology developed at Google. Disclaimer: This is not an official Google product. *(archived)*
 * [16EAGLE/moveVis](https://github.com/16EAGLE/moveVis) - An R package for visualizing movement data (e.g. from GPS tracking) and synchronous environmental data (e.g. from remote sensing) as video animations.
 * [hadley/babynames](https://github.com/hadley/babynames) - An R package containing US baby names from the SSA
 * [karoliskoncevicius/basetheme](https://github.com/karoliskoncevicius/basetheme) - Themes for base plotting system in R
@@ -916,8 +916,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [r-lib/testthat](https://github.com/r-lib/testthat) - An R 📦 to make testing 😀
 * [tonyfischetti/assertr](https://github.com/tonyfischetti/assertr) - Assertive programming for R analysis pipelines
 * [r-lib/covr](https://github.com/r-lib/covr) - Test coverage reports for R
-* [ropensci/charlatan](https://github.com/ropensci/charlatan) - Create fake data in R
 * [mllg/checkmate](https://github.com/mllg/checkmate) - Fast and versatile argument checks
+* [ropensci/charlatan](https://github.com/ropensci/charlatan) - Create fake data in R
 * [r-lib/waldo](https://github.com/r-lib/waldo) - Find differences between R objects
 * [trinker/wakefield](https://github.com/trinker/wakefield) - Generate random data sets
 * [markvanderloo/tinytest](https://github.com/markvanderloo/tinytest) - A lightweight, no-dependency, but full-featured package for unit testing in R
@@ -1032,9 +1032,9 @@ A curated list of awesome R frameworks, libraries and software.
 * [renkun-ken/pipeR](https://github.com/renkun-ken/pipeR) - Multi-Paradigm Pipeline Implementation
 * [yihui/xfun](https://github.com/yihui/xfun) - Miscellaneous R functions
 * [hughjonesd/santoku](https://github.com/hughjonesd/santoku) - A versatile cutting tool for R
+* [r-lib/ellipsis](https://github.com/r-lib/ellipsis) - Tools for Working with ...
 * [tomaztk/Useless_R_functions](https://github.com/tomaztk/Useless_R_functions) - Useless R Functions. That's it
 * [WinVector/wrapr](https://github.com/WinVector/wrapr) - Wrap R for Sweet R Code
-* [r-lib/ellipsis](https://github.com/r-lib/ellipsis) - Tools for Working with ...
 * [ColinFay/attempt](https://github.com/ColinFay/attempt) - Tools for defensive programming in R
 
 ## Science and Math
@@ -1075,12 +1075,12 @@ A curated list of awesome R frameworks, libraries and software.
 * [MicheleNuijten/statcheck](https://github.com/MicheleNuijten/statcheck) - A spellchecker for statistics
 * [strengejacke/sjstats](https://github.com/strengejacke/sjstats) - Effect size measures and significance tests
 * [CausalInference/gfoRmula](https://github.com/CausalInference/gfoRmula) - The gfoRmula package implements the parametric g-formula in R. The parametric g-formula (Robins, 1986) uses longitudinal data with time-varying treatments and confounders to estimate the risk or mean of an outcome under hypothetical treatment strategies specified by the user.
-* [nicholasjclark/mvgam](https://github.com/nicholasjclark/mvgam) - {mvgam} R 📦 to fit Dynamic Bayesian Generalized Additive Models for multivariate modeling and forecasting
+* [nicholasjclark/mvgam](https://github.com/nicholasjclark/mvgam) - R 📦 for Bayesian State-Space models: brms writes the observation model and mvgam adds latent dynamics, such as VARs, dynamic factors, JSDMs, occupancy and N-mixture models
 * [jslefche/piecewiseSEM](https://github.com/jslefche/piecewiseSEM) - Piecewise Structural Equation Modeling in R
 * [privefl/bigstatsr](https://github.com/privefl/bigstatsr) - R package for statistical tools with big matrices stored on disk.
 * [SteffenMoritz/imputeTS](https://github.com/SteffenMoritz/imputeTS) - CRAN R Package: Time Series Missing Value Imputation
-* [stan-dev/posterior](https://github.com/stan-dev/posterior) - The posterior R package
 * [jacob-long/jtools](https://github.com/jacob-long/jtools) - Tools for summarizing/visualizing regressions and other helpful stuff
+* [stan-dev/posterior](https://github.com/stan-dev/posterior) - The posterior R package
 * [mkearney/tidyversity](https://github.com/mkearney/tidyversity) - 🎓 Tidy tools for academics
 * [stan-dev/cmdstanr](https://github.com/stan-dev/cmdstanr) - CmdStanR: the R interface to CmdStan
 * [openpharma/mmrm](https://github.com/openpharma/mmrm) - Mixed Models for Repeated Measures (MMRM) in R.
@@ -1112,8 +1112,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [r-spatial/rgee](https://github.com/r-spatial/rgee) - Google Earth Engine for R
 * [r-lidar/lidR](https://github.com/r-lidar/lidR) - Airborne LiDAR data manipulation and visualisation for forestry application
 * [jinworks/CellChat](https://github.com/jinworks/CellChat) - R toolkit for inference, visualization and analysis of cell-cell communication from single-cell and spatially resolved transcriptomics
-* [immunogenomics/harmony](https://github.com/immunogenomics/harmony) - Fast, sensitive and accurate integration of single-cell data with Harmony
 * [massimoaria/bibliometrix](https://github.com/massimoaria/bibliometrix) - An R-tool for comprehensive science mapping analysis. A package for quantitative research in scientometrics and bibliometrics.
+* [immunogenomics/harmony](https://github.com/immunogenomics/harmony) - Fast, sensitive and accurate integration of single-cell data with Harmony
 * [joey711/phyloseq](https://github.com/joey711/phyloseq) - phyloseq is a set of classes, wrappers, and tools (in R) to make it easier to import, store, and analyze phylogenetic sequencing data; and to reproducibly share that data and analysis with others. See the phyloseq front page:
 * [r-spatial/stars](https://github.com/r-spatial/stars) - Spatiotemporal Arrays, Raster and Vector Data Cubes
 * [wilkox/gggenes](https://github.com/wilkox/gggenes) - ➡️️➡️️⬅️️➡️️ Draw gene arrow maps in ggplot2
@@ -1130,8 +1130,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [xia-lab/MetaboAnalystR](https://github.com/xia-lab/MetaboAnalystR) - R package for MetaboAnalyst
 * [junjunlab/scRNAtoolVis](https://github.com/junjunlab/scRNAtoolVis) - Useful functions to make your scRNA-seq plot more cool!
 * [luukvdmeer/sfnetworks](https://github.com/luukvdmeer/sfnetworks) - Tidy Geospatial Networks in R
-* [bernatgel/karyoploteR](https://github.com/bernatgel/karyoploteR) - karyoploteR - An R/Bioconductor package to plot arbitrary data along the genome
 * [bkelly-lab/ReplicationCrisis](https://github.com/bkelly-lab/ReplicationCrisis) - Code for "Is There a Replication Crisis in Finance" by Jensen, Kelly and Pedersen (2023)
+* [bernatgel/karyoploteR](https://github.com/bernatgel/karyoploteR) - karyoploteR - An R/Bioconductor package to plot arbitrary data along the genome
 * [BorchLab/scRepertoire](https://github.com/BorchLab/scRepertoire) - A toolkit for single-cell immune profiling
 * [openair-project/openair](https://github.com/openair-project/openair) - 🧭 Open source tools for air quality data analysis
 * [BioinformaticsFMRP/TCGAbiolinks](https://github.com/BioinformaticsFMRP/TCGAbiolinks) - TCGAbiolinks
@@ -1141,96 +1141,96 @@ A curated list of awesome R frameworks, libraries and software.
 * [xiaolei-lab/rMVP](https://github.com/xiaolei-lab/rMVP) - :postbox: A Memory-efficient, Visualization-enhanced, and Parallel-accelerated Tool For Genome-Wide Association Study
 * [pwwang/scplotter](https://github.com/pwwang/scplotter) - scplotter is an R package that is built upon plotthis. It provides a set of functions to visualize single-cell sequencing and spatial data in an easy and efficient way.
 * [pharmaverse/admiral](https://github.com/pharmaverse/admiral) - ADaM in R Asset Library
-* [microbiome/microbiome](https://github.com/microbiome/microbiome) - microbiome R package
 * [mengxu98/scop](https://github.com/mengxu98/scop) - An R package for single-cell and spatial omics analysis, integration, interpretation, and visualization.
+* [microbiome/microbiome](https://github.com/microbiome/microbiome) - microbiome R package
 * [samuel-marsh/scCustomize](https://github.com/samuel-marsh/scCustomize) - R package with collection of functions created and/or curated to aid in the visualization and analysis of single-cell data using R.
 * [saezlab/decoupleR](https://github.com/saezlab/decoupleR) - R package to infer biological activities from omics data using a collection of methods.
 * [cailab-tamu/scTenifoldKnk](https://github.com/cailab-tamu/scTenifoldKnk) - R/MATLAB package to perform virtual knockout experiments on single-cell gene regulatory networks.
 * [GenomicSEM/GenomicSEM](https://github.com/GenomicSEM/GenomicSEM) - R-package for structural equation modeling based on GWAS summary data
 * [bleutner/RStoolbox](https://github.com/bleutner/RStoolbox) - Remote Sensing Data Analysis in R 🛰
-* [IOBR/IOBR](https://github.com/IOBR/IOBR) - IOBR is an R package to perform comprehensive analysis of tumor microenvironment and signatures for immuno-oncology. https://iobr.github.io/IOBR/
 * [ChiLiubio/microeco](https://github.com/ChiLiubio/microeco) - An R package for downstream data analysis of microbiome omics data
+* [IOBR/IOBR](https://github.com/IOBR/IOBR) - IOBR is an R package to perform comprehensive analysis of tumor microenvironment and signatures for immuno-oncology. https://iobr.github.io/IOBR/
 * [OpenDroneMap/FIELDimageR](https://github.com/OpenDroneMap/FIELDimageR) - FIELDimageR: A R package to analyze orthomosaic images from agricultural field trials. This package is a compilation of functions to analyze pos-mosaicking images from research fields, and allows to: crop the image; remove soil effect; build vegetation indices; rotate the image; build the plot shapefile; extract information for each plot; and evaluate stand count, canopy percentage, and plant height.
-* [satijalab/sctransform](https://github.com/satijalab/sctransform) - R package for modeling single cell UMI expression data using regularized negative binomial regression
 * [mixOmics-org/mixOmics](https://github.com/mixOmics-org/mixOmics) - Development repository for the Bioconductor package 'mixOmics '
+* [satijalab/sctransform](https://github.com/satijalab/sctransform) - R package for modeling single cell UMI expression data using regularized negative binomial regression
 * [knausb/vcfR](https://github.com/knausb/vcfR) - Tools to work with variant call format files
 * [al2na/methylKit](https://github.com/al2na/methylKit) - R package for DNA methylation analysis
-* [RGLab/MAST](https://github.com/RGLab/MAST) - Tools and methods for analysis of single cell assay data in R
 * [r-spatialecology/landscapemetrics](https://github.com/r-spatialecology/landscapemetrics) - Landscape Metrics for Categorical Map Patterns 🗺️ in R
-* [jackwasey/icd](https://github.com/jackwasey/icd) - *New maintainer/owner needed* Fast ICD-10 and ICD-9 comorbidities, decoding and validation in R. NB use main instead of master for default branch.
+* [RGLab/MAST](https://github.com/RGLab/MAST) - Tools and methods for analysis of single cell assay data in R
 * [GoekeLab/bambu](https://github.com/GoekeLab/bambu) - Reference-guided transcript discovery and quantification for long read RNA-Seq data
+* [jackwasey/icd](https://github.com/jackwasey/icd) - *New maintainer/owner needed* Fast ICD-10 and ICD-9 comorbidities, decoding and validation in R. NB use main instead of master for default branch.
 * [sdmTMB/sdmTMB](https://github.com/sdmTMB/sdmTMB) - An R package for spatial and spatiotemporal GLMMs with TMB
 * [PecanProject/pecan](https://github.com/PecanProject/pecan) - The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.
 * [noriakis/ggkegg](https://github.com/noriakis/ggkegg) - Analyzing and visualizing KEGG information using the grammar of graphics
 * [enblacar/SCpubr](https://github.com/enblacar/SCpubr) - Generate high quality, publication ready visualizations for single cell transcriptomics data.
 * [junjunlab/GseaVis](https://github.com/junjunlab/GseaVis) - An implement R package to visualize GSEA results
 * [sneumann/xcms](https://github.com/sneumann/xcms) - This is the git repository matching the Bioconductor package xcms: LC/MS and GC/MS Data Analysis
-* [r-simmer/simmer](https://github.com/r-simmer/simmer) - Discrete-Event Simulation for R
 * [emanuelhuber/RGPR](https://github.com/emanuelhuber/RGPR) - Ground-penetrating radar (GPR) data processing and visualisation: a free and open-source software package (R language)
 * [kharchenkolab/conos](https://github.com/kharchenkolab/conos) - R package for the joint analysis of multiple single-cell RNA-seq datasets
-* [iSEE/iSEE](https://github.com/iSEE/iSEE) - R/shiny interface for interactive visualization of data in SummarizedExperiment objects
-* [omarwagih/ggseqlogo](https://github.com/omarwagih/ggseqlogo) - Publication-quality sequence logos in R
+* [r-simmer/simmer](https://github.com/r-simmer/simmer) - Discrete-Event Simulation for R
 * [jotech/gapseq](https://github.com/jotech/gapseq) - Informed prediction and analysis of bacterial metabolic pathways and genome-scale networks
+* [omarwagih/ggseqlogo](https://github.com/omarwagih/ggseqlogo) - Publication-quality sequence logos in R
+* [iSEE/iSEE](https://github.com/iSEE/iSEE) - R/shiny interface for interactive visualization of data in SummarizedExperiment objects
 * [griffithlab/GenVisR](https://github.com/griffithlab/GenVisR) - Genome data visualizations
 * [privefl/bigsnpr](https://github.com/privefl/bigsnpr) - R package for the analysis of massive SNP arrays.
-* [ropensci/biomartr](https://github.com/ropensci/biomartr) - Genomic Data Retrieval with R
 * [r-spatial/qgisprocess](https://github.com/r-spatial/qgisprocess) - R package to use QGIS processing algorithms
-* [KlausVigo/phangorn](https://github.com/KlausVigo/phangorn) - Phylogenetic analysis in R
+* [ropensci/biomartr](https://github.com/ropensci/biomartr) - Genomic Data Retrieval with R
 * [chr1swallace/coloc](https://github.com/chr1swallace/coloc) - Repo for the R package coloc
+* [KlausVigo/phangorn](https://github.com/KlausVigo/phangorn) - Phylogenetic analysis in R
 * [theislab/zellkonverter](https://github.com/theislab/zellkonverter) - Conversion between scRNA-seq objects
 * [cafferychen777/ggpicrust2](https://github.com/cafferychen777/ggpicrust2) - Make Picrust2 Output Analysis and Visualization Easier
+* [SingleR-inc/SingleR](https://github.com/SingleR-inc/SingleR) - Clone of the Bioconductor repository for the SingleR package.
 * [egeulgen/pathfindR](https://github.com/egeulgen/pathfindR) - pathfindR: Enrichment Analysis Utilizing Active Subnetworks
 * [SSSYDYSSS/TransProR](https://github.com/SSSYDYSSS/TransProR) - Analysis and visualization of multi-omics data. In ongoing development: multi-modal fusion, sparse learning, and spatio-temporal effects...
-* [SingleR-inc/SingleR](https://github.com/SingleR-inc/SingleR) - Clone of the Bioconductor repository for the SingleR package.
 * [VanLoo-lab/ascat](https://github.com/VanLoo-lab/ascat) - ASCAT R package
 * [thibautjombart/adegenet](https://github.com/thibautjombart/adegenet) - adegenet: a R package for the multivariate analysis of genetic markers
 * [mikejohnson51/climateR](https://github.com/mikejohnson51/climateR) - An R 📦 for getting point and gridded climate data by AOI
 * [rspatial/geodata](https://github.com/rspatial/geodata) - download geographic data
 * [scverse/anndataR](https://github.com/scverse/anndataR) - AnnData interoperability in R
 * [cwatson/brainGraph](https://github.com/cwatson/brainGraph) - Graph theory analysis of brain MRI data
-* [yiluheihei/microbiomeMarker](https://github.com/yiluheihei/microbiomeMarker) - R package for microbiome biomarker discovery
 * [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) - chromatin Variability Across Regions (of the genome!)
 * [ropensci/osmextract](https://github.com/ropensci/osmextract) - Download and import OpenStreetMap data from Geofabrik and other providers
+* [yiluheihei/microbiomeMarker](https://github.com/yiluheihei/microbiomeMarker) - R package for microbiome biomarker discovery
 * [YuLab-SMU/MicrobiotaProcess](https://github.com/YuLab-SMU/MicrobiotaProcess) - :microbe: A comprehensive R package for deep mining microbiome
 * [velocyto-team/velocyto.R](https://github.com/velocyto-team/velocyto.R) - RNA velocity estimation in R
-* [PoisonAlien/trackplot](https://github.com/PoisonAlien/trackplot) - Generate IGV style locus tracks from bigWig files in R
 * [opengeos/whiteboxR](https://github.com/opengeos/whiteboxR) - WhiteboxTools R Frontend
+* [PoisonAlien/trackplot](https://github.com/PoisonAlien/trackplot) - Generate IGV style locus tracks from bigWig files in R
 * [carlos-alberto-silva/rGEDI](https://github.com/carlos-alberto-silva/rGEDI) - rGEDI: An R Package for NASA's Global Ecosystem Dynamics Investigation (GEDI) Data Visualization and Processing.
 * [sachit27/greenR](https://github.com/sachit27/greenR) - greenR is an R package that enables the quantification, analysis, and visualization of urban greenness within city networks. It leverages data from OpenStreetMap (www.openstreetmap.org) and is implemented as both an R package and a Shiny web application for user-friendly interaction.
-* [r-spatial/RQGIS](https://github.com/r-spatial/RQGIS) - RQGIS - integrating R with QGIS *(archived)*
 * [ropensci/webchem](https://github.com/ropensci/webchem) - Chemical Information from the Web
+* [r-spatial/RQGIS](https://github.com/r-spatial/RQGIS) - RQGIS - integrating R with QGIS *(archived)*
 * [jbisanz/qiime2R](https://github.com/jbisanz/qiime2R) - Import qiime2 artifacts to R
-* [theislab/kBET](https://github.com/theislab/kBET) - An R package to test for batch effects in high-dimensional single-cell RNA sequencing data.
-* [hms-dbmi/scde](https://github.com/hms-dbmi/scde) - R package for analyzing single-cell RNA-seq data
 * [stefpeschel/NetCoMi](https://github.com/stefpeschel/NetCoMi) - Network construction, analysis, and comparison for microbial compositional data
+* [hms-dbmi/scde](https://github.com/hms-dbmi/scde) - R package for analyzing single-cell RNA-seq data
+* [theislab/kBET](https://github.com/theislab/kBET) - An R package to test for batch effects in high-dimensional single-cell RNA sequencing data.
+* [stephenturner/qqman](https://github.com/stephenturner/qqman) - An R package for creating Q-Q and manhattan plots from GWAS results
 * [epigen/MrBiomics](https://github.com/epigen/MrBiomics) - MrBiomics: Composable modules and recipes automate bioinformatics for multi-omics analyses
 * [saezlab/OmnipathR](https://github.com/saezlab/OmnipathR) - R client for the OmniPath web service
-* [stephenturner/qqman](https://github.com/stephenturner/qqman) - An R package for creating Q-Q and manhattan plots from GWAS results
 * [metrumresearchgroup/mrgsolve](https://github.com/metrumresearchgroup/mrgsolve) - Simulate from ODE-based population PK/PD and QSP models in R
 * [hemberg-lab/scRNA.seq.datasets](https://github.com/hemberg-lab/scRNA.seq.datasets) - Collection of public scRNA-Seq datasets used by our group
 * [jamesjiadazhan/dietaryindex](https://github.com/jamesjiadazhan/dietaryindex) - R Package for Calculating Healthy Eating Index-2020 (HEI2020), Alternative Healthy Eating Index (AHEI), Dietary Approaches to Stop Hypertension (DASH), Mediterranean Diet (MED), Dietary Inflammation Index (DII), and Planetary Health Diet Index from the EAT-Lancet Commission (PHDI) for the NHANES, ASA24, DHQ, and other dietary assessments
 * [stephenturner/annotables](https://github.com/stephenturner/annotables) - R data package for annotating/converting Gene IDs
-* [ranghetti/sen2r](https://github.com/ranghetti/sen2r) - Find, Download and Process Sentinel-2 Data
 * [10XGenomics/loupeR](https://github.com/10XGenomics/loupeR) - Convert Seurat objects to 10x Genomics Loupe files.
+* [ranghetti/sen2r](https://github.com/ranghetti/sen2r) - Find, Download and Process Sentinel-2 Data
+* [dankelley/oce](https://github.com/dankelley/oce) - R package for oceanographic processing
 * [rich-iannone/splitr](https://github.com/rich-iannone/splitr) - Use the HYSPLIT model from inside R and do more with it
 * [saezlab/dorothea](https://github.com/saezlab/dorothea) - R package to access DoRothEA's regulons
-* [ShixiangWang/sigminer](https://github.com/ShixiangWang/sigminer) - 🌲 An easy-to-use and scalable toolkit for genomic alteration signature (a.k.a. mutational signature) analysis and visualization in R https://shixiangwang.github.io/sigminer/reference/index.html
-* [dankelley/oce](https://github.com/dankelley/oce) - R package for oceanographic processing
 * [ropensci/MODIStsp](https://github.com/ropensci/MODIStsp) - An "R" package for automatic download and preprocessing of MODIS Land Products Time Series
 * [rspatial/raster](https://github.com/rspatial/raster) - R raster package https://rspatial.github.io/raster/reference/raster-package.html
-* [PheWAS/PheWAS](https://github.com/PheWAS/PheWAS) - The PheWAS R package
+* [ShixiangWang/sigminer](https://github.com/ShixiangWang/sigminer) - 🌲 An easy-to-use and scalable toolkit for genomic alteration signature (a.k.a. mutational signature) analysis and visualization in R https://shixiangwang.github.io/sigminer/reference/index.html
 * [CornellLabofOrnithology/auk](https://github.com/CornellLabofOrnithology/auk) - Working with eBird data in R
+* [PheWAS/PheWAS](https://github.com/PheWAS/PheWAS) - The PheWAS R package
 * [MRCIEU/gwasglue](https://github.com/MRCIEU/gwasglue) - Linking GWAS data to analytical tools in R
 * [eliocamp/metR](https://github.com/eliocamp/metR) - Tools for Easier Analysis of Meteorological Fields
-* [PaulingLiu/ROGUE](https://github.com/PaulingLiu/ROGUE) - Assessing the purity of single cell population
 * [ayueme/easyTCGA](https://github.com/ayueme/easyTCGA) - 📦R包：Make TCGA download and prepare easy!
+* [PaulingLiu/ROGUE](https://github.com/PaulingLiu/ROGUE) - Assessing the purity of single cell population
 * [royfrancis/pophelper](https://github.com/royfrancis/pophelper) - An R package to analyse and visualise admixture proportions from STRUCTURE, fastSTRUCTURE, TESS, ADMIXTURE etc.
 * [wadpac/GGIR](https://github.com/wadpac/GGIR) - Code corresponding to R package GGIR
-* [grunwaldlab/metacoder](https://github.com/grunwaldlab/metacoder) - Parsing, Manipulation, and Visualization of Metabarcoding/Taxonomic data
 * [alyssafrazee/ballgown](https://github.com/alyssafrazee/ballgown) - Bioconductor package "ballgown", devel version. Isoform-level differential expression analysis in R.
+* [grunwaldlab/metacoder](https://github.com/grunwaldlab/metacoder) - Parsing, Manipulation, and Visualization of Metabarcoding/Taxonomic data
 * [ANTsX/ANTsR](https://github.com/ANTsX/ANTsR) - R interface to the ANTs biomedical image processing library
-* [lindbrook/cholera](https://github.com/lindbrook/cholera) - R Package for Analyzing John Snow's 1854 Cholera Map
 * [lgatto/MSnbase](https://github.com/lgatto/MSnbase) - Base Classes and Functions for Mass Spectrometry and Proteomics
+* [lindbrook/cholera](https://github.com/lindbrook/cholera) - R Package for Analyzing John Snow's 1854 Cholera Map
 * [prioritizr/prioritizr](https://github.com/prioritizr/prioritizr) - Systematic conservation prioritization in R
 * [walkerke/crsuggest](https://github.com/walkerke/crsuggest) - Get appropriate CRS suggestions for your spatial data in R
 * [R-ArcGIS/arcgisbinding](https://github.com/R-ArcGIS/arcgisbinding) - Bridge library to connect ArcGIS and R, including arcgisbinding R library.
@@ -1254,7 +1254,7 @@ A curated list of awesome R frameworks, libraries and software.
 * [jokergoo/ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap) - Make Complex Heatmaps
 * [fossasia/tofsims](https://github.com/fossasia/tofsims)
 * [rstudio/plumber](https://github.com/rstudio/plumber) - Turn your R code into a web API.
-* [jrnold/ggthemes](https://github.com/jrnold/ggthemes) - Additional themes, scales, and geoms for ggplot2
+* [jrnold/ggthemes](https://github.com/jrnold/ggthemes) - Themes, scales, and geoms for ggplot2 that reproduce the styles of The Economist, the WSJ, Tufte, and others
 * [kassambara/ggpubr](https://github.com/kassambara/ggpubr) - 'ggplot2' Based Publication Ready Plots
 * [slowkow/ggrepel](https://github.com/slowkow/ggrepel) - :round_pushpin: Repel overlapping text labels away from each other in your ggplot2 figures.
 * [YuLab-SMU/clusterProfiler](https://github.com/YuLab-SMU/clusterProfiler) - :bar_chart: A universal enrichment tool for interpreting omics data
@@ -1270,16 +1270,16 @@ A curated list of awesome R frameworks, libraries and software.
 * [jmzeng1314/GEO](https://github.com/jmzeng1314/GEO)
 * [davidgohel/ggiraph](https://github.com/davidgohel/ggiraph) - make 'ggplot' graphics interactive
 * [daattali/addinslist](https://github.com/daattali/addinslist) - 📜 Discover and install useful RStudio addins
-* [hyu020/MoRad](https://github.com/hyu020/MoRad)
-* [google/rappor](https://github.com/google/rappor) - RAPPOR: Privacy-Preserving Reporting Algorithms *(archived)*
 * [zonination/perceptions](https://github.com/zonination/perceptions) - Perceptions of Probability and Numbers
+* [google/rappor](https://github.com/google/rappor) - RAPPOR: Privacy-Preserving Reporting Algorithms *(archived)*
+* [hyu020/MoRad](https://github.com/hyu020/MoRad)
 * [SiatBioInf/panCTC](https://github.com/SiatBioInf/panCTC)
 * [tidymodels/tidymodels](https://github.com/tidymodels/tidymodels) - Easily install and load the tidymodels packages
 * [Mcompetitions/M4-methods](https://github.com/Mcompetitions/M4-methods) - Data, Benchmarks, and methods submitted to the M4 forecasting competition
 * [rgeirhos/texture-vs-shape](https://github.com/rgeirhos/texture-vs-shape) - Pre-trained models, data, code & materials from the paper "ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness" (ICLR 2019 Oral)
 * [tidyverse/lubridate](https://github.com/tidyverse/lubridate) - Make working with dates in R just that little bit easier
-* [thackl/gggenomes](https://github.com/thackl/gggenomes) - A grammar of graphics for comparative genomics
 * [selva86/datasets](https://github.com/selva86/datasets) - A collection of datasets of ML problem solving
+* [thackl/gggenomes](https://github.com/thackl/gggenomes) - A grammar of graphics for comparative genomics
 * [natverse/malecns](https://github.com/natverse/malecns) - Access to the latest 'Janelia FlyEM' datasets
 * [erikgahner/PolData](https://github.com/erikgahner/PolData) - A dataset with political datasets
 * [opencpu/opencpu](https://github.com/opencpu/opencpu) - OpenCPU system for embedded scientific computation and reproducible research
@@ -1291,10 +1291,10 @@ A curated list of awesome R frameworks, libraries and software.
 * [JohsEnevoldsen/literature-clock](https://github.com/JohsEnevoldsen/literature-clock) - Clock using time quotes from the literature, based on the work of Jaap Meijers
 * [jbengler/tidyplots](https://github.com/jbengler/tidyplots) - Tidy Plots for Scientific Papers
 * [dgrtwo/fuzzyjoin](https://github.com/dgrtwo/fuzzyjoin) - Join tables together on inexact matching
-* [ModelOriented/DrWhy](https://github.com/ModelOriented/DrWhy) - DrWhy is the collection of tools for eXplainable AI (XAI). It's based on shared principles and simple grammar for exploration, explanation and visualisation of predictive models.
-* [zhanghao-njmu/SCP](https://github.com/zhanghao-njmu/SCP) - An end-to-end Single-Cell Pipeline designed to facilitate comprehensive analysis and exploration of single-cell data.
-* [broadinstitute/infercnv](https://github.com/broadinstitute/infercnv) - Inferring CNV from Single-Cell RNA-Seq
 * [saeyslab/nichenetr](https://github.com/saeyslab/nichenetr) - NicheNet: predict active ligand-target links between interacting cells
+* [broadinstitute/infercnv](https://github.com/broadinstitute/infercnv) - Inferring CNV from Single-Cell RNA-Seq
+* [zhanghao-njmu/SCP](https://github.com/zhanghao-njmu/SCP) - An end-to-end Single-Cell Pipeline designed to facilitate comprehensive analysis and exploration of single-cell data.
+* [ModelOriented/DrWhy](https://github.com/ModelOriented/DrWhy) - DrWhy is the collection of tools for eXplainable AI (XAI). It's based on shared principles and simple grammar for exploration, explanation and visualisation of predictive models.
 * [teunbrand/ggh4x](https://github.com/teunbrand/ggh4x) - ggplot extension: options for tailored facets, multiple colourscales and miscellaneous
 * [Misterursw/interactive_modify_figures_from_python](https://github.com/Misterursw/interactive_modify_figures_from_python)
 * [njtierney/naniar](https://github.com/njtierney/naniar) - Tidy data structures, summaries, and visualisations for missing data
@@ -1311,17 +1311,17 @@ A curated list of awesome R frameworks, libraries and software.
 * [tidyverts/fable](https://github.com/tidyverts/fable) - Tidy time series forecasting
 * [Pecners/rayshader_portraits](https://github.com/Pecners/rayshader_portraits)
 * [business-science/modeltime](https://github.com/business-science/modeltime) - Modeltime unlocks time series forecast models and machine learning in one framework
-* [marcusvolz/strava](https://github.com/marcusvolz/strava) - Create artistic visualisations with your exercise data
-* [oncologylab/craftgrn](https://github.com/oncologylab/craftgrn) - Combined RNA and ATAC Footprint Training of Gene Regulatory Network
 * [davidsjoberg/ggbump](https://github.com/davidsjoberg/ggbump) - A geom for ggplot to create bump plots
+* [marcusvolz/strava](https://github.com/marcusvolz/strava) - Create artistic visualisations with your exercise data
+* [posit-dev/skills](https://github.com/posit-dev/skills) - A collection of Claude Skills from Posit
+* [oncologylab/craftgrn](https://github.com/oncologylab/craftgrn) - Combined RNA and ATAC Footprint Training of Gene Regulatory Network
 * [Azure/Azure-TDSP-ProjectTemplate](https://github.com/Azure/Azure-TDSP-ProjectTemplate) - TDSP: Data science project template repository with standardized directory structure and document templates to support efficient project execution and collaboration. *(archived)*
 * [kassambara/survminer](https://github.com/kassambara/survminer) - Survival Analysis and Visualization
-* [rstudio/blastula](https://github.com/rstudio/blastula) - Easily send great-looking HTML email messages from R
 * [eclarke/ggbeeswarm](https://github.com/eclarke/ggbeeswarm) - Column scatter / beeswarm-style plots in ggplot2
+* [rstudio/blastula](https://github.com/rstudio/blastula) - Easily send great-looking HTML email messages from R
 * [CheyneyComputerScience/CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) - Crowd Sourced Emotional Multimodal Actors Dataset (CREMA-D)
 * [benjjneb/dada2](https://github.com/benjjneb/dada2) - Accurate sample inference from amplicon data with single nucleotide resolution
 * [omnideconv/immunedeconv](https://github.com/omnideconv/immunedeconv) - A unified interface to immune deconvolution methods (CIBERSORT, EPIC, quanTIseq, TIMER, xCell, MCPcounter) and mouse deconvolution methods
-* [posit-dev/skills](https://github.com/posit-dev/skills) - A collection of Claude Skills from Posit
 * [yutannihilation/gghighlight](https://github.com/yutannihilation/gghighlight) - Highlight points and lines in ggplot2
 * [jiayiliujiayi/2020nCov_individual_archives](https://github.com/jiayiliujiayi/2020nCov_individual_archives) - "Every individual matters. Every individual has a role to play." This is a repository that archives the individual stories during the COVID19 pandemic. 备份普通人在疫情期间的记录。（持续翻译 & 更新中）
 * [rstudio/hex-stickers](https://github.com/rstudio/hex-stickers) - RStudio hex stickers
@@ -1330,50 +1330,50 @@ A curated list of awesome R frameworks, libraries and software.
 * [nmaggiulli/of-dollars-and-data](https://github.com/nmaggiulli/of-dollars-and-data) - Repo for ofdollarsanddata.com blog
 * [smorabit/hdWGCNA](https://github.com/smorabit/hdWGCNA) - High dimensional weighted gene co-expression network analysis
 * [systematicinvestor/SIT](https://github.com/systematicinvestor/SIT) - Systematic Investor Toolkit
-* [walmes/Tikz](https://github.com/walmes/Tikz) - Galley of Tikz drawings.
 * [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) - Differential expression of RNA-seq data using the Negative Binomial
+* [walmes/Tikz](https://github.com/walmes/Tikz) - Galley of Tikz drawings.
 * [markfairbanks/tidytable](https://github.com/markfairbanks/tidytable) - Tidy interface to 'data.table'
+* [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3)
 * [kevinblighe/EnhancedVolcano](https://github.com/kevinblighe/EnhancedVolcano) - Publication-ready volcano plots with enhanced colouring and labeling
 * [cellgeni/sceasy](https://github.com/cellgeni/sceasy) - A package to help convert different single-cell data formats to each other
-* [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3)
 * [lrberge/fixest](https://github.com/lrberge/fixest) - Fixed-effects estimations
 * [alserglab/fgsea](https://github.com/alserglab/fgsea) - Fast Gene Set Enrichment Analysis
 * [TheEconomist/covid-19-the-economist-global-excess-deaths-model](https://github.com/TheEconomist/covid-19-the-economist-global-excess-deaths-model) - The Economist's model to estimate excess deaths to the covid-19 pandemic
 * [fbreitwieser/pavian](https://github.com/fbreitwieser/pavian) - 🌈 Interactive analysis of metagenomics data
-* [gadenbuie/xaringanthemer](https://github.com/gadenbuie/xaringanthemer) - 😎 Give your xaringan slides some style
-* [SocialCatalystLab/ape-papers](https://github.com/SocialCatalystLab/ape-papers) - Can policy evaluation be automated? Or inevitably create hallucinated AI slop? We are trying to find out.
 * [nflverse/nflverse-data](https://github.com/nflverse/nflverse-data) - Automated nflverse data repository
-* [wleepang/DesktopDeployR](https://github.com/wleepang/DesktopDeployR) - A framework for deploying self-contained R-based applications to the desktop
+* [SocialCatalystLab/ape-papers](https://github.com/SocialCatalystLab/ape-papers) - Can policy evaluation be automated? Or inevitably create hallucinated AI slop? We are trying to find out.
+* [gadenbuie/xaringanthemer](https://github.com/gadenbuie/xaringanthemer) - 😎 Give your xaringan slides some style
 * [JGCRI/gcam-core](https://github.com/JGCRI/gcam-core) - GCAM -- The Global Change Analysis Model
-* [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) - Multi-Omics Factor Analysis
-* [GuangchuangYu/nCov2019](https://github.com/GuangchuangYu/nCov2019) - query stats of infected coronavirus cases
-* [manlius/muxViz](https://github.com/manlius/muxViz) - Analysis and Visualization of Interconnected Multilayer Networks
+* [wleepang/DesktopDeployR](https://github.com/wleepang/DesktopDeployR) - A framework for deploying self-contained R-based applications to the desktop
 * [rvlenth/emmeans](https://github.com/rvlenth/emmeans) - Estimated marginal means
-* [wilkelab/ggridges](https://github.com/wilkelab/ggridges) - Ridgeline plots in ggplot2
+* [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) - Multi-Omics Factor Analysis
 * [bcallaway11/did](https://github.com/bcallaway11/did) - Difference in Differences with Multiple Periods, website: https://bcallaway11.github.io/did
+* [manlius/muxViz](https://github.com/manlius/muxViz) - Analysis and Visualization of Interconnected Multilayer Networks
+* [GuangchuangYu/nCov2019](https://github.com/GuangchuangYu/nCov2019) - query stats of infected coronavirus cases
+* [wilkelab/ggridges](https://github.com/wilkelab/ggridges) - Ridgeline plots in ggplot2
+* [softdorothy/GliderPRO](https://github.com/softdorothy/GliderPRO) - Sources for the Macintosh game, Glider PRO, written by John Calhoun and published by Casady & Green Inc.
 * [moodymudskipper/flow](https://github.com/moodymudskipper/flow) - View and Browse Code Using Flow Diagrams
 * [Derek-Jones/ESEUR-code-data](https://github.com/Derek-Jones/ESEUR-code-data) - Code and data used to create the examples in "Evidence-based Software Engineering based on the publicly available data"
-* [softdorothy/GliderPRO](https://github.com/softdorothy/GliderPRO) - Sources for the Macintosh game, Glider PRO, written by John Calhoun and published by Casady & Green Inc.
 * [RinteRface/shinyMobile](https://github.com/RinteRface/shinyMobile) - shiny API for Framework7 (IOS/android)
-* [jeffreybreen/twitter-sentiment-analysis-tutorial-201107](https://github.com/jeffreybreen/twitter-sentiment-analysis-tutorial-201107) - Code to reproduce the simple sentiment analysis from my presentation
 * [crsh/citr](https://github.com/crsh/citr) - RStudio Addin to Insert Markdown Citations from a BibTeX file or Zotero
+* [jeffreybreen/twitter-sentiment-analysis-tutorial-201107](https://github.com/jeffreybreen/twitter-sentiment-analysis-tutorial-201107) - Code to reproduce the simple sentiment analysis from my presentation
 * [jespermaag/gganatogram](https://github.com/jespermaag/gganatogram) - Create anatograms using ggplot2
-* [MattCowgill/ggannotate](https://github.com/MattCowgill/ggannotate) - Interactively annotate ggplots
 * [tidymodels/yardstick](https://github.com/tidymodels/yardstick) - Tidy methods for measuring model performance
-* [thomasp85/tweenr](https://github.com/thomasp85/tweenr) - Interpolate your data
-* [ricardo-bion/ggtech](https://github.com/ricardo-bion/ggtech) - ggplot2 tech themes, scales, and geoms
-* [kpatel427/YouTubeTutorials](https://github.com/kpatel427/YouTubeTutorials)
+* [MattCowgill/ggannotate](https://github.com/MattCowgill/ggannotate) - Interactively annotate ggplots
 * [giotto-suite/Giotto](https://github.com/giotto-suite/Giotto) - Spatial omics analysis toolbox
+* [thomasp85/tweenr](https://github.com/thomasp85/tweenr) - Interpolate your data
+* [kpatel427/YouTubeTutorials](https://github.com/kpatel427/YouTubeTutorials)
 * [trevorld/ggpattern](https://github.com/trevorld/ggpattern) - ggplot geoms with pattern fills
-* [junjunlab/ClusterGVis](https://github.com/junjunlab/ClusterGVis) - One-step to Cluster and Visualize Gene Expression Matrix
 * [paleolimbot/ggspatial](https://github.com/paleolimbot/ggspatial) - Enhancing spatial visualization in ggplot2
+* [ricardo-bion/ggtech](https://github.com/ricardo-bion/ggtech) - ggplot2 tech themes, scales, and geoms
 * [glmmTMB/glmmTMB](https://github.com/glmmTMB/glmmTMB) - glmmTMB
+* [junjunlab/ClusterGVis](https://github.com/junjunlab/ClusterGVis) - One-step to Cluster and Visualize Gene Expression Matrix
 * [kassambara/factoextra](https://github.com/kassambara/factoextra) - Extract and Visualize the Results of Multivariate Data Analyses
 * [johnmyleswhite/MLNotes](https://github.com/johnmyleswhite/MLNotes) - Very concise notes on machine learning and statistics.
 * [kevinblighe/PCAtools](https://github.com/kevinblighe/PCAtools) - PCAtools: everything Principal Components Analysis
 * [nflverse/nfldata](https://github.com/nflverse/nfldata) - NFL Data (by Lee Sharpe)
-* [davidgohel/officedown](https://github.com/davidgohel/officedown)
 * [satijalab/seurat-wrappers](https://github.com/satijalab/seurat-wrappers) - Community-provided extensions to Seurat
+* [davidgohel/officedown](https://github.com/davidgohel/officedown)
 * [bcaffo/Caffo-Coursera](https://github.com/bcaffo/Caffo-Coursera) - A repository of my Coursera latex code and notes
 * [primaryobjects/voice-gender](https://github.com/primaryobjects/voice-gender) - Gender recognition by voice and speech analysis
 * [jtlandis/ggside](https://github.com/jtlandis/ggside) - ggplot2 extension allowing for plotting various geometries as side panels using the ggplot2 API
@@ -1381,40 +1381,41 @@ A curated list of awesome R frameworks, libraries and software.
 * [h2oai/db-benchmark](https://github.com/h2oai/db-benchmark) - reproducible benchmark of database-like ops
 * [jhelvy/splitKbCompare](https://github.com/jhelvy/splitKbCompare) - An interactive tool for comparing layouts of different split mechanical keyboards
 * [kstreet13/slingshot](https://github.com/kstreet13/slingshot) - Functions for identifying and characterizing continuous developmental trajectories in single-cell data.
-* [broadinstitute/ssGSEA2.0](https://github.com/broadinstitute/ssGSEA2.0) - Single sample Gene Set Enrichment analysis (ssGSEA) and PTM Enrichment Analysis (PTM-SEA)
 * [ropensci/software-review](https://github.com/ropensci/software-review) - rOpenSci Software Peer Review.
-* [tidymodels/tune](https://github.com/tidymodels/tune) - Tools for tidy parameter tuning
+* [broadinstitute/ssGSEA2.0](https://github.com/broadinstitute/ssGSEA2.0) - Single sample Gene Set Enrichment analysis (ssGSEA) and PTM Enrichment Analysis (PTM-SEA)
 * [bnosac/taskscheduleR](https://github.com/bnosac/taskscheduleR) - Schedule R scripts/processes with the Windows task scheduler.
-* [JoGall/soccermatics](https://github.com/JoGall/soccermatics) - Tools for visualisation and analysis of soccer tracking and event data
+* [tidymodels/tune](https://github.com/tidymodels/tune) - Tools for tidy parameter tuning
 * [Jfortin1/ComBatHarmonization](https://github.com/Jfortin1/ComBatHarmonization) - Harmonization of multi-site imaging data with ComBat
+* [JoGall/soccermatics](https://github.com/JoGall/soccermatics) - Tools for visualisation and analysis of soccer tracking and event data
 * [davidsjoberg/ggsankey](https://github.com/davidsjoberg/ggsankey) - Make sankey, alluvial and sankey bump plots in ggplot
 * [business-science/anomalize](https://github.com/business-science/anomalize) - Tidy anomaly detection
 * [eddelbuettel/littler](https://github.com/eddelbuettel/littler) - A scripting and command-line front-end for GNU R
 * [gadenbuie/ggpomological](https://github.com/gadenbuie/ggpomological) - 🍑 Pomological plot theme for ggplot2
 * [juliasilge/widyr](https://github.com/juliasilge/widyr) - Widen, process, and re-tidy a dataset
-* [jkeirstead/scholar](https://github.com/jkeirstead/scholar) - Analyse citation data from Google Scholar
 * [carmonalab/ProjecTILs](https://github.com/carmonalab/ProjecTILs) - Interpretation of cell states using reference single-cell maps
+* [jkeirstead/scholar](https://github.com/jkeirstead/scholar) - Analyse citation data from Google Scholar
 * [rasmusab/bayesian_first_aid](https://github.com/rasmusab/bayesian_first_aid) - Inside every classical test there is a Bayesian model trying to get out.
+* [DuoWaMisi/ebot](https://github.com/DuoWaMisi/ebot)
 * [r-lib/memoise](https://github.com/r-lib/memoise) - Easy memoisation for R
 * [r3fang/SnapATAC](https://github.com/r3fang/SnapATAC) - Analysis Pipeline for Single Cell ATAC-seq
 * [ccodwg/Covid19Canada](https://github.com/ccodwg/Covid19Canada) - Epidemiological Data from the COVID-19 Epidemic in Canada *(archived)*
-* [xuranw/MuSiC](https://github.com/xuranw/MuSiC) - Multi-subject Single Cell Deconvolution
 * [pachterlab/sleuth](https://github.com/pachterlab/sleuth) - Differential analysis of RNA-Seq
-* [r-lib/slider](https://github.com/r-lib/slider) - Sliding Window Functions
-* [hplgit/doconce](https://github.com/hplgit/doconce) - Lightweight markup language - document once, include anywhere
-* [IndrajeetPatil/statsExpressions](https://github.com/IndrajeetPatil/statsExpressions) - Tidy data frames and expressions with statistical summaries 📜
-* [synth-inference/synthdid](https://github.com/synth-inference/synthdid) - Synthetic difference in differences
-* [gaospecial/ggVennDiagram](https://github.com/gaospecial/ggVennDiagram) - A 'ggplot2' implement of Venn Diagram.
+* [xuranw/MuSiC](https://github.com/xuranw/MuSiC) - Multi-subject Single Cell Deconvolution
 * [navinlabcode/copykat](https://github.com/navinlabcode/copykat)
+* [synth-inference/synthdid](https://github.com/synth-inference/synthdid) - Synthetic difference in differences
+* [r-lib/slider](https://github.com/r-lib/slider) - Sliding Window Functions
+* [IndrajeetPatil/statsExpressions](https://github.com/IndrajeetPatil/statsExpressions) - Tidy data frames and expressions with statistical summaries 📜
+* [hplgit/doconce](https://github.com/hplgit/doconce) - Lightweight markup language - document once, include anywhere
+* [gaospecial/ggVennDiagram](https://github.com/gaospecial/ggVennDiagram) - A 'ggplot2' implement of Venn Diagram.
+* [prisma-flowdiagram/PRISMA2020](https://github.com/prisma-flowdiagram/PRISMA2020) - Produce PRISMA-2020 compliant flow diagrams
 * [HaobinZhou/Get_MR](https://github.com/HaobinZhou/Get_MR) - A package for running MR In batches and in parallel quickly
-* [braverock/quantstrat](https://github.com/braverock/quantstrat)
 * [tidyverts/feasts](https://github.com/tidyverts/feasts) - Feature Extraction And Statistics for Time Series
+* [braverock/quantstrat](https://github.com/braverock/quantstrat)
 * [fivethirtyeight/guns-data](https://github.com/fivethirtyeight/guns-data)
 * [jmzeng1314/my_WGCNA](https://github.com/jmzeng1314/my_WGCNA)
 * [echen/dirichlet-process](https://github.com/echen/dirichlet-process) - Introduction to Nonparametric Bayes, Infinite Mixture Models, and the Dirichlet Process (+ McDonald's)
-* [prisma-flowdiagram/PRISMA2020](https://github.com/prisma-flowdiagram/PRISMA2020) - Produce PRISMA-2020 compliant flow diagrams
-* [JamesHWade/gpttools](https://github.com/JamesHWade/gpttools) - gpttools extends gptstudio for package development to help you document code, write tests, or even explain code
 * [sdparekh/zUMIs](https://github.com/sdparekh/zUMIs) - zUMIs: A fast and flexible pipeline to process RNA sequencing data with UMIs
+* [JamesHWade/gpttools](https://github.com/JamesHWade/gpttools) - gpttools extends gptstudio for package development to help you document code, write tests, or even explain code
 * [vqv/ggbiplot](https://github.com/vqv/ggbiplot) - A biplot based on ggplot2
 * [rexyai/RestRserve](https://github.com/rexyai/RestRserve) - R web API framework for building high-performance microservices and app backends
 * [cole-trapnell-lab/monocle-release](https://github.com/cole-trapnell-lab/monocle-release)
@@ -1422,167 +1423,169 @@ A curated list of awesome R frameworks, libraries and software.
 * [clauswilke/ggjoy](https://github.com/clauswilke/ggjoy) - Deprecated. Please use ggridges.
 * [yihui/servr](https://github.com/yihui/servr) - A simple HTTP server in R
 * [datalorax/slidex](https://github.com/datalorax/slidex) - Convert PowerPoint Slides to xaringan (remark.js) Slides
-* [raivokolde/pheatmap](https://github.com/raivokolde/pheatmap) - Pretty heatmaps
+* [martyput/MDP_book](https://github.com/martyput/MDP_book)
 * [EpiModel/EpiModel](https://github.com/EpiModel/EpiModel) - Mathematical Modeling of Infectious Disease Dynamics
 * [kosukeimai/qss](https://github.com/kosukeimai/qss) - Supplementary Materials for ``Quantitative Social Science: An Introduction''
+* [raivokolde/pheatmap](https://github.com/raivokolde/pheatmap) - Pretty heatmaps
 * [sigven/pcgr](https://github.com/sigven/pcgr) - Personal Cancer Genome Reporter (PCGR)
-* [martyput/MDP_book](https://github.com/martyput/MDP_book)
 * [TheEconomist/the-economist-war-fire-model](https://github.com/TheEconomist/the-economist-war-fire-model) - Source code and data for The Economist's Ukraine war-fire model
 * [cgroza/GraffiTE](https://github.com/cgroza/GraffiTE) - GraffiTE is a pipeline that finds polymorphic transposable elements in genome assemblies and/or long reads, and genotypes the discovered polymorphisms in read sets using genome-graphs.
-* [coolbutuseless/dplyr-cli](https://github.com/coolbutuseless/dplyr-cli) - Manipulate CSV files on the command line using dplyr
-* [eddelbuettel/tint](https://github.com/eddelbuettel/tint) - Tint is not Tufte
-* [genomicsclass/dagdata](https://github.com/genomicsclass/dagdata) - Data for the HarvardX courses: PH525x
 * [plger/scDblFinder](https://github.com/plger/scDblFinder) - Methods for detecting doublets in single-cell sequencing data
+* [eddelbuettel/tint](https://github.com/eddelbuettel/tint) - Tint is not Tufte
+* [coolbutuseless/dplyr-cli](https://github.com/coolbutuseless/dplyr-cli) - Manipulate CSV files on the command line using dplyr
 * [ggsegverse/ggseg](https://github.com/ggsegverse/ggseg) - Plotting tool for brain atlases, in ggplot
-* [showteeth/ggcoverage](https://github.com/showteeth/ggcoverage) - Visualize and annotate genomic coverage with ggplot2
-* [yufree/sciguide](https://github.com/yufree/sciguide) - 现代科研指北
-* [digitalcytometry/cytotrace2](https://github.com/digitalcytometry/cytotrace2) - CytoTRACE 2 is an interpretable AI method for predicting cellular potency and absolute developmental potential from scRNA-seq data.
-* [facebookincubator/GeoLift](https://github.com/facebookincubator/GeoLift) - GeoLift is an end-to-end geo-experimental methodology based on Synthetic Control Methods used to measure the true incremental effect (Lift) of ad campaign.
+* [genomicsclass/dagdata](https://github.com/genomicsclass/dagdata) - Data for the HarvardX courses: PH525x
 * [jtlovell/GENESPACE](https://github.com/jtlovell/GENESPACE)
+* [yufree/sciguide](https://github.com/yufree/sciguide) - 现代科研指北
+* [showteeth/ggcoverage](https://github.com/showteeth/ggcoverage) - Visualize and annotate genomic coverage with ggplot2
+* [florianhartig/DHARMa](https://github.com/florianhartig/DHARMa) - Diagnostics for HierArchical Regression Models
+* [kevinsblake/NatParksPalettes](https://github.com/kevinsblake/NatParksPalettes) - Color palette package inspired by National Parks
+* [facebookincubator/GeoLift-Legacy](https://github.com/facebookincubator/GeoLift-Legacy) - Legacy version of GeoLift, an end-to-end geo-experimental methodology based on synthetic control methods for measuring the incremental impact of ad campaigns. For the current package, see: https://github.com/facebookincubator/GeoLift-Legacy/.
+* [bioFAM/MOFA](https://github.com/bioFAM/MOFA) - Multi-Omics Factor Analysis
+* [digitalcytometry/cytotrace2](https://github.com/digitalcytometry/cytotrace2) - CytoTRACE 2 is an interpretable AI method for predicting cellular potency and absolute developmental potential from scRNA-seq data.
+* [R-CoderDotCom/econocharts](https://github.com/R-CoderDotCom/econocharts) - Microeconomics/macroeconomics charts in ggplot2
 * [shenlab-sinai/ngsplot](https://github.com/shenlab-sinai/ngsplot) - Quick mining and visualization of NGS data by integrating genomic databases
 * [chasemc/electricShine](https://github.com/chasemc/electricShine) - Create Standalone Installable Shiny Apps *(archived)*
-* [R-CoderDotCom/econocharts](https://github.com/R-CoderDotCom/econocharts) - Microeconomics/macroeconomics charts in ggplot2
-* [bioFAM/MOFA](https://github.com/bioFAM/MOFA) - Multi-Omics Factor Analysis
-* [florianhartig/DHARMa](https://github.com/florianhartig/DHARMa) - Diagnostics for HierArchical Regession Models
-* [kevinsblake/NatParksPalettes](https://github.com/kevinsblake/NatParksPalettes) - Color palette package inspired by National Parks
-* [AtherEnergy/ggTimeSeries](https://github.com/AtherEnergy/ggTimeSeries) - Time series visualisation
-* [Raymo111/Raymo111](https://github.com/Raymo111/Raymo111) - My awesome profile README
-* [adw96/biostat561](https://github.com/adw96/biostat561) - Course materials for BIOST561
 * [pharmaverse/teal](https://github.com/pharmaverse/teal) - Exploratory Web Apps for Analyzing Clinical Trial Data
 * [jldbc/coffee-quality-database](https://github.com/jldbc/coffee-quality-database) - Building the Coffee Quality Institute Database
-* [lazappi/clustree](https://github.com/lazappi/clustree) - Visualise Clusterings at Different Resolutions
-* [dariyasydykova/open_projects](https://github.com/dariyasydykova/open_projects) - This repository contains ROC and precision-recall curve animations
+* [adw96/biostat561](https://github.com/adw96/biostat561) - Course materials for BIOST561
+* [AtherEnergy/ggTimeSeries](https://github.com/AtherEnergy/ggTimeSeries) - Time series visualisation
+* [Raymo111/Raymo111](https://github.com/Raymo111/Raymo111) - My awesome profile README
 * [qrmtutorial/qrm](https://github.com/qrmtutorial/qrm) - qrm
+* [asheshrambachan/HonestDiD](https://github.com/asheshrambachan/HonestDiD) - Robust inference in difference-in-differences and event study designs
+* [dariyasydykova/open_projects](https://github.com/dariyasydykova/open_projects) - This repository contains ROC and precision-recall curve animations
+* [lazappi/clustree](https://github.com/lazappi/clustree) - Visualise Clusterings at Different Resolutions
 * [YuLab-SMU/ChIPseeker](https://github.com/YuLab-SMU/ChIPseeker) - :dart: ChIP peak Annotation, Comparison and Visualization
 * [YuLab-SMU/enrichplot](https://github.com/YuLab-SMU/enrichplot) - Visualization of Functional Enrichment Result
-* [asheshrambachan/HonestDiD](https://github.com/asheshrambachan/HonestDiD) - Robust inference in difference-in-differences and event study designs
 * [r-lib/bench](https://github.com/r-lib/bench) - High Precision Timing of R Expressions
+* [saezlab/liana](https://github.com/saezlab/liana) - LIANA: a LIgand-receptor ANalysis frAmework
 * [thomasp85/fiery](https://github.com/thomasp85/fiery) - A flexible and lightweight web server
 * [toddwschneider/nyc-citibike-data](https://github.com/toddwschneider/nyc-citibike-data) - NYC Citi Bike system data and analysis
 * [rstudio/thematic](https://github.com/rstudio/thematic) - Theme ggplot2, lattice, and base graphics based on a few simple settings.
-* [daattali/shiny-server](https://github.com/daattali/shiny-server) - My personal Shiny server
-* [digitalcytometry/ecotyper](https://github.com/digitalcytometry/ecotyper) - EcoTyper is a machine learning framework for large-scale identification of cell states and cellular ecosystems from gene expression data.
-* [rmcelreath/causal_salad_2021](https://github.com/rmcelreath/causal_salad_2021) - One day course on causal inference, MPI-EVA 9 September 2021
-* [ryantibs/conformal](https://github.com/ryantibs/conformal) - Tools for conformal inference in regression
-* [saezlab/liana](https://github.com/saezlab/liana) - LIANA: a LIgand-receptor ANalysis frAmework
-* [lindeloev/job](https://github.com/lindeloev/job) - job: free Your RStudio Console
+* [jiabowang/GAPIT](https://github.com/jiabowang/GAPIT) - Genome Association Predict Integrate Tools
 * [ropensci/tesseract](https://github.com/ropensci/tesseract) - Bindings to Tesseract OCR engine for R
+* [ryantibs/conformal](https://github.com/ryantibs/conformal) - Tools for conformal inference in regression
+* [digitalcytometry/ecotyper](https://github.com/digitalcytometry/ecotyper) - EcoTyper is a machine learning framework for large-scale identification of cell states and cellular ecosystems from gene expression data.
+* [daattali/shiny-server](https://github.com/daattali/shiny-server) - My personal Shiny server
+* [lindeloev/job](https://github.com/lindeloev/job) - job: free Your RStudio Console
+* [rmcelreath/causal_salad_2021](https://github.com/rmcelreath/causal_salad_2021) - One day course on causal inference, MPI-EVA 9 September 2021
+* [shufinskiy/nba_data](https://github.com/shufinskiy/nba_data) - NBA play-by-play data from stats.nba.com, data.nba.com, pbpstats.com, and also shots information with season 1996/97
 * [cdeterman/gpuR](https://github.com/cdeterman/gpuR) - R interface to use GPU's
 * [Gibbsdavidl/CatterPlots](https://github.com/Gibbsdavidl/CatterPlots) - Did you ever wish you could make scatter plots with cat shaped points? Now you can!
+* [ipea/r5r](https://github.com/ipea/r5r)
 * [mlverse/chattr](https://github.com/mlverse/chattr)
-* [HelenaLC/muscat](https://github.com/HelenaLC/muscat) - Multi-sample multi-group scRNA-seq analysis tools
 * [rcastelo/GSVA](https://github.com/rcastelo/GSVA) - Gene set variation analysis
-* [jiabowang/GAPIT](https://github.com/jiabowang/GAPIT) - Genome Association Predict Integrate Tools
-* [shufinskiy/nba_data](https://github.com/shufinskiy/nba_data) - NBA play-by-play data from stats.nba.com, data.nba.com, pbpstats.com, and also shots information with season 1996/97
+* [HelenaLC/muscat](https://github.com/HelenaLC/muscat) - Multi-sample multi-group scRNA-seq analysis tools
+* [IrinaStatsLab/Awesome-CGM](https://github.com/IrinaStatsLab/Awesome-CGM) - List of CGM datasets
 * [ZJUFanLab/scCATCH](https://github.com/ZJUFanLab/scCATCH) - Automatic Annotation on Cell Types of Clusters from Single-Cell RNA Sequencing Data
 * [johnmyleswhite/SimpleAintEasy](https://github.com/johnmyleswhite/SimpleAintEasy) - A compendium of the pitfalls and problems that arise when using standard statistical methods
+* [etiennebacher/tidypolars](https://github.com/etiennebacher/tidypolars) - More efficient tidyverse code, using polars in the background
 * [hhenoida/dataanalytics](https://github.com/hhenoida/dataanalytics) - This is repository is to be used alongwith with Training Provided through LMS of Henry Harvin Education
-* [IrinaStatsLab/Awesome-CGM](https://github.com/IrinaStatsLab/Awesome-CGM) - List of CGM datasets
-* [rakshitha123/TSForecasting](https://github.com/rakshitha123/TSForecasting) - This repository contains the implementations related to the experiments of a set of publicly available datasets that are used in the time series forecasting research space.
 * [ropensci-archive/elastic](https://github.com/ropensci-archive/elastic) - R client for the Elasticsearch HTTP API *(archived)*
 * [ShinyEd/intro-stats](https://github.com/ShinyEd/intro-stats) - Shiny apps for introductory statistics
 * [daranzolin/ViewPipeSteps](https://github.com/daranzolin/ViewPipeSteps) - Create tabs of View() output for each chained pipe
-* [ipea/r5r](https://github.com/ipea/r5r)
-* [etiennebacher/tidypolars](https://github.com/etiennebacher/tidypolars) - More efficient tidyverse code, using polars in the background
+* [rakshitha123/TSForecasting](https://github.com/rakshitha123/TSForecasting) - This repository contains the implementations related to the experiments of a set of publicly available datasets that are used in the time series forecasting research space.
+* [BorchLab/escape](https://github.com/BorchLab/escape) - Easy single cell analysis platform for enrichment
 * [braverock/PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics)
 * [rladies/starter-kit](https://github.com/rladies/starter-kit) - Some useful R-Ladies files :purple_heart: :earth_africa: *(archived)*
 * [VPetukhov/ggrastr](https://github.com/VPetukhov/ggrastr) - Raster geoms for ggplot2
-* [BorchLab/escape](https://github.com/BorchLab/escape) - Easy single cell analysis platform for enrichment
+* [davidaknowles/leafcutter](https://github.com/davidaknowles/leafcutter) - Annotation-free quantification of RNA splicing. Yang I. Li, David A. Knowles, Jack Humphrey, Alvaro N. Barbeira, Scott P. Dickinson, Hae Kyung Im, Jonathan K. Pritchard
+* [rudeboybert/JSE_OkCupid](https://github.com/rudeboybert/JSE_OkCupid) - Journal of Statistical Education Paper on Using OkCupid Data for Data Science Courses
 * [corynissen/foodborne_classifier](https://github.com/corynissen/foodborne_classifier) - The classifier used in the http://foodborne.smartchicagoapps.org/ application.
 * [easystats/datawizard](https://github.com/easystats/datawizard) - Magic potions to clean and transform your data 🧙
-* [rudeboybert/JSE_OkCupid](https://github.com/rudeboybert/JSE_OkCupid) - Journal of Statistical Education Paper on Using OkCupid Data for Data Science Courses
-* [davidaknowles/leafcutter](https://github.com/davidaknowles/leafcutter) - Annotation-free quantification of RNA splicing. Yang I. Li, David A. Knowles, Jack Humphrey, Alvaro N. Barbeira, Scott P. Dickinson, Hae Kyung Im, Jonathan K. Pritchard
+* [liamrevell/phytools](https://github.com/liamrevell/phytools)
 * [Tychobra/polished](https://github.com/Tychobra/polished) - Authentication and Administration for Shiny apps
 * [posit-dev/r-shinylive](https://github.com/posit-dev/r-shinylive)
-* [ericrayanderson/shinymaterial](https://github.com/ericrayanderson/shinymaterial)
-* [liamrevell/phytools](https://github.com/liamrevell/phytools)
+* [kharchenkolab/numbat](https://github.com/kharchenkolab/numbat) - Haplotype-aware CNV analysis from single-cell RNA-seq, ATAC-seq, and multiome
 * [Oshlack/splatter](https://github.com/Oshlack/splatter) - Simple simulation of single-cell RNA sequencing data
 * [zdk123/SpiecEasi](https://github.com/zdk123/SpiecEasi) - Sparse InversE Covariance estimation for Ecological Association and Statistical Inference
-* [kharchenkolab/numbat](https://github.com/kharchenkolab/numbat) - Haplotype-aware CNV analysis from single-cell RNA-seq, ATAC-seq, and multiome
+* [ericrayanderson/shinymaterial](https://github.com/ericrayanderson/shinymaterial)
+* [igordot/genomics](https://github.com/igordot/genomics) - A collection of scripts and notes related to genomics and bioinformatics
+* [TheUpshot/leo-senate-model](https://github.com/TheUpshot/leo-senate-model) - Code and data for The Upshot's Senate model.
+* [huayc09/SeuratExtend](https://github.com/huayc09/SeuratExtend)
 * [StateOfCalifornia/CalCAT](https://github.com/StateOfCalifornia/CalCAT) - Application for assessing the many different models available for understanding COVID19 transmission and spread
 * [Terminus2049/Wechatscope](https://github.com/Terminus2049/Wechatscope) - 被删微信公众号文章存档
-* [TheUpshot/leo-senate-model](https://github.com/TheUpshot/leo-senate-model) - Code and data for The Upshot's Senate model.
-* [igordot/genomics](https://github.com/igordot/genomics) - A collection of scripts and notes related to genomics and bioinformatics
-* [huayc09/SeuratExtend](https://github.com/huayc09/SeuratExtend)
-* [zachmayer/caretEnsemble](https://github.com/zachmayer/caretEnsemble) - caret models all the way down :turtle:
 * [hadley/data-baby-names](https://github.com/hadley/data-baby-names) - Distribution of US baby names, 1880-2008
 * [idmn/ggview](https://github.com/idmn/ggview) - Ggplot picture previewer
 * [rstudio/shinymeta](https://github.com/rstudio/shinymeta) - Record and expose Shiny app logic using metaprogramming
+* [zachmayer/caretEnsemble](https://github.com/zachmayer/caretEnsemble) - caret models all the way down :turtle:
 * [trestletech/shinyAce](https://github.com/trestletech/shinyAce) - Integrating the Ace editor with Shiny.
 * [rasmusab/beepr](https://github.com/rasmusab/beepr) - The package that sounds as it is called.
-* [rstudio/htmltools](https://github.com/rstudio/htmltools) - Tools for HTML generation and output
 * [cellgeni/schard](https://github.com/cellgeni/schard) - reticulate-free single cell format conversion
-* [dynverse/dynbenchmark](https://github.com/dynverse/dynbenchmark) - Comparison of methods for trajectory inference on single-cell data 🥇
-* [rstudio-conf-2020/time-series-forecasting](https://github.com/rstudio-conf-2020/time-series-forecasting)
+* [rstudio/htmltools](https://github.com/rstudio/htmltools) - Tools for HTML generation and output
 * [toddwschneider/agency-loan-level](https://github.com/toddwschneider/agency-loan-level) - Loan-level analysis of Fannie Mae and Freddie Mac data
 * [broadinstitute/ichorCNA](https://github.com/broadinstitute/ichorCNA) - Estimating tumor fraction in cell-free DNA from ultra-low-pass whole genome sequencing.
+* [dynverse/dynbenchmark](https://github.com/dynverse/dynbenchmark) - Comparison of methods for trajectory inference on single-cell data 🥇
+* [rstudio-conf-2020/time-series-forecasting](https://github.com/rstudio-conf-2020/time-series-forecasting)
 * [thengl/GeoMLA](https://github.com/thengl/GeoMLA) - Machine Learning algorithms for spatial and spatiotemporal data
 * [immunogenomics/presto](https://github.com/immunogenomics/presto) - Fast Wilcoxon and auROC
+* [pablobarbera/twitter_ideology](https://github.com/pablobarbera/twitter_ideology) - Estimating Ideological Positions with Twitter Data
 * [roblanf/minion_qc](https://github.com/roblanf/minion_qc) - Quality control for MinION sequencing data
 * [YuLab-SMU/ggmsa](https://github.com/YuLab-SMU/ggmsa) - :traffic_light: Visualizing publication-quality multiple sequence alignment using ggplot2
 * [cboettig/knitcitations](https://github.com/cboettig/knitcitations) - :package: Generate citations for knitr markdown and html files
-* [forkonlp/N2H4](https://github.com/forkonlp/N2H4) - 네이버 뉴스 수집을 위한 도구
-* [pablobarbera/twitter_ideology](https://github.com/pablobarbera/twitter_ideology) - Estimating Ideological Positions with Twitter Data
+* [MarcElosua/SPOTlight](https://github.com/MarcElosua/SPOTlight) - Spatial Transcriptomics Capture Location Deconvolution
 * [SGDDNB/ShinyCell](https://github.com/SGDDNB/ShinyCell) - Shiny Interactive Web Apps for Single-Cell Data
 * [tesselle/khroma](https://github.com/tesselle/khroma) - Colour Schemes for Scientific Data Visualization - :exclamation: Moved to https://codeberg.org/tesselle/khroma
+* [forkonlp/N2H4](https://github.com/forkonlp/N2H4) - 네이버 뉴스 수집을 위한 도구
 * [docopt/docopt.R](https://github.com/docopt/docopt.R) - Command-line interface description language for R (http://docopt.org)
 * [VictimOfMaths/COVID-19](https://github.com/VictimOfMaths/COVID-19) - Plots and analysis relating to the pandemic
-* [cnicault/tidytuesday](https://github.com/cnicault/tidytuesday) - My contribution to the #TidyTuesday challenge, with the visualizations and code
+* [carmonalab/GeneNMF](https://github.com/carmonalab/GeneNMF) - Methods to discover gene programs on single-cell data
 * [dtm2451/dittoSeq](https://github.com/dtm2451/dittoSeq) - Color blindness friendly visualization of single-cell and bulk RNA-sequencing data
 * [Irrationone/cellassign](https://github.com/Irrationone/cellassign) - Automated, probabilistic assignment of cell types in scRNA-seq data
-* [MarcElosua/SPOTlight](https://github.com/MarcElosua/SPOTlight) - Spatial Transcriptomics Capture Location Deconvolution
 * [carmonalab/UCell](https://github.com/carmonalab/UCell) - Gene set scoring for single-cell data
+* [cnicault/tidytuesday](https://github.com/cnicault/tidytuesday) - My contribution to the #TidyTuesday challenge, with the visualizations and code
+* [l-magnificence/Mime](https://github.com/l-magnificence/Mime) - Machine learning-based integration model with elegant performance
 * [choonghyunryu/dlookr](https://github.com/choonghyunryu/dlookr) - Tools for Data Diagnosis, Exploration, Transformation
-* [carmonalab/GeneNMF](https://github.com/carmonalab/GeneNMF) - Methods to discover gene programs on single-cell data
 * [zhangyuqing/ComBat-seq](https://github.com/zhangyuqing/ComBat-seq) - Batch effect adjustment based on negative binomial regression for RNA sequencing count data
 * [dill/emoGG](https://github.com/dill/emoGG) - :chart_with_upwards_trend::heart_eyes_cat: Emoji in ggplot2 :heart_eyes_cat::chart_with_upwards_trend:
 * [flujoo/gm](https://github.com/flujoo/gm) - R Package for Music Creation
 * [harrelfe/Hmisc](https://github.com/harrelfe/Hmisc) - Harrell Miscellaneous
+* [cmdcolin/oddgenes](https://github.com/cmdcolin/oddgenes) - A small database of weird gene annotations
 * [NickCH-K/causalbook](https://github.com/NickCH-K/causalbook) - Replication code and downloadable example data sets for The Effect
-* [tidymodels/workflows](https://github.com/tidymodels/workflows) - Modeling Workflows
 * [eparker12/nCoV_tracker](https://github.com/eparker12/nCoV_tracker) - Covid 2019 interactive mapping tool
-* [l-magnificence/Mime](https://github.com/l-magnificence/Mime) - Machine learning-based integration model with elegant performance
-* [mjskay/ggblend](https://github.com/mjskay/ggblend) - Support for blend modes in ggplot2
+* [tidymodels/workflows](https://github.com/tidymodels/workflows) - Modeling Workflows
 * [davidsjoberg/ggstream](https://github.com/davidsjoberg/ggstream) - A package to make streamplots
 * [JJ/top-github-users-data](https://github.com/JJ/top-github-users-data) - Data obtained with the top-github-users script
-* [MatthewBJane/ThemePark](https://github.com/MatthewBJane/ThemePark) - Fun ggplot themes for popular culture
 * [aertslab/AUCell](https://github.com/aertslab/AUCell) - AUCell: score single cells with gene regulatory networks
+* [MatthewBJane/ThemePark](https://github.com/MatthewBJane/ThemePark) - Fun ggplot themes for popular culture
+* [mjskay/ggblend](https://github.com/mjskay/ggblend) - Support for blend modes in ggplot2
 * [GeneticistHere/ggplot2-20-journal-cases](https://github.com/GeneticistHere/ggplot2-20-journal-cases)
+* [wu-yc/scMetabolism](https://github.com/wu-yc/scMetabolism) - Quantifying metabolism activity at the single-cell resolution
 * [r-lib/keyring](https://github.com/r-lib/keyring) - :closed_lock_with_key: Access the system credential store from R
+* [shinyFiles/shinyFiles](https://github.com/shinyFiles/shinyFiles) - A shiny extension for server side file access
+* [hadley/genzplyr](https://github.com/hadley/genzplyr) - dplyr but make it bussin fr fr no cap
 * [freeCodeCamp/2016-new-coder-survey](https://github.com/freeCodeCamp/2016-new-coder-survey) - *(archived)*
 * [funkyheatmap/funkyheatmap](https://github.com/funkyheatmap/funkyheatmap) - Visualising data frames as funky heatmaps 📊
 * [jokergoo/EnrichedHeatmap](https://github.com/jokergoo/EnrichedHeatmap) - make enriched heatmap which visualizes the enrichment of genomic signals to specific target regions.
 * [lionel-/ggstance](https://github.com/lionel-/ggstance) - Horizontal ggplot2 components
 * [TickingClock1992/RIdeogram](https://github.com/TickingClock1992/RIdeogram)
-* [hadley/genzplyr](https://github.com/hadley/genzplyr) - dplyr but make it bussin fr fr no cap
-* [wu-yc/scMetabolism](https://github.com/wu-yc/scMetabolism) - Quantifying metabolism activity at the single-cell resolution
 * [kjhealy/socviz](https://github.com/kjhealy/socviz) - Support files for a data visualization course and book
+* [financial-astrology-research/financial-astrology-stats](https://github.com/financial-astrology-research/financial-astrology-stats) - We research the correlations between astrology planet cycles and price effect for multiples financial markets using statistics and machine learning techniques. Join the community discussions at Telegram:
+* [kassambara/ggcorrplot](https://github.com/kassambara/ggcorrplot) - Visualization of a correlation matrix using ggplot2
 * [linjf15/MR_tricks](https://github.com/linjf15/MR_tricks)
 * [weizhouUMICH/SAIGE](https://github.com/weizhouUMICH/SAIGE)
-* [kassambara/ggcorrplot](https://github.com/kassambara/ggcorrplot) - Visualization of a correlation matrix using ggplot2
-* [zumbov2/votemapswitzerland](https://github.com/zumbov2/votemapswitzerland) - A Swiss version of the famous visualization «Land doesn't vote, people do.»
-* [financial-astrology-research/financial-astrology-stats](https://github.com/financial-astrology-research/financial-astrology-stats) - We research the correlations between astrology planet cycles and price effect for multiples financial markets using statistics and machine learning techniques. Join the community discussions at Telegram:
-* [JoniColeman/gwas_scripts](https://github.com/JoniColeman/gwas_scripts) - Codebook from my GWAS cookbook
-* [coolbutuseless/ggrgl](https://github.com/coolbutuseless/ggrgl) - 3d extension to ggplot
-* [stefanedwards/lemon](https://github.com/stefanedwards/lemon) - 🍋 Lemon --- Freshing up your ggplots
 * [dayoonkwon/BioAge](https://github.com/dayoonkwon/BioAge) - Biological Age Calculations Using Several Biomarker Algorithms
+* [zumbov2/votemapswitzerland](https://github.com/zumbov2/votemapswitzerland) - A Swiss version of the famous visualization «Land doesn't vote, people do.»
+* [stefanedwards/lemon](https://github.com/stefanedwards/lemon) - 🍋 Lemon --- Freshing up your ggplots
+* [JoniColeman/gwas_scripts](https://github.com/JoniColeman/gwas_scripts) - Codebook from my GWAS cookbook
 * [bgreenwell/vip](https://github.com/bgreenwell/vip) - Variable Importance Plots (VIPs)
-* [datawookie/emayili](https://github.com/datawookie/emayili) - An R package for sending email messages.
-* [decryptr/decryptr](https://github.com/decryptr/decryptr) - An extensible API for breaking captchas
-* [xuzhougeng/Learn-Bioinformatics-by-RNA-seq](https://github.com/xuzhougeng/Learn-Bioinformatics-by-RNA-seq)
+* [coolbutuseless/ggrgl](https://github.com/coolbutuseless/ggrgl) - 3d extension to ggplot
 * [edward130603/BayesSpace](https://github.com/edward130603/BayesSpace) - Bayesian model for clustering and enhancing the resolution of spatial gene expression experiments.
+* [datawookie/emayili](https://github.com/datawookie/emayili) - An R package for sending email messages.
 * [ifunam/programacion-estadistica-r](https://github.com/ifunam/programacion-estadistica-r)
+* [xuzhougeng/Learn-Bioinformatics-by-RNA-seq](https://github.com/xuzhougeng/Learn-Bioinformatics-by-RNA-seq)
+* [decryptr/decryptr](https://github.com/decryptr/decryptr) - An extensible API for breaking captchas
 * [compbiomed/singleCellTK](https://github.com/compbiomed/singleCellTK) - Interactively analyze single cell genomic data
+* [trinker/qdap](https://github.com/trinker/qdap) - Quantitative Discourse Analysis Package: Bridging the gap between qualitative data and quantitative analysis
 * [AnalytixWare/ShinySky](https://github.com/AnalytixWare/ShinySky) - Various UI widgets/components not part of Shiny e.g. alerts, styled buttons
 * [CSSEGISandData/COVID-19_Unified-Dataset](https://github.com/CSSEGISandData/COVID-19_Unified-Dataset) - Unified COVID-19 Dataset
-* [dynverse/dyno](https://github.com/dynverse/dyno) - Inferring, interpreting and visualising trajectories using a streamlined set of packages 🦕
-* [trinker/qdap](https://github.com/trinker/qdap) - Quantitative Discourse Analysis Package: Bridging the gap between qualitative data and quantitative analysis
 * [davidski/evaluator](https://github.com/davidski/evaluator) - ⚖Open Source Toolkit for Quantitative Risk Assessment
+* [neurorestore/Libra](https://github.com/neurorestore/Libra)
 * [rpremraj/mailR](https://github.com/rpremraj/mailR) - A utility to send emails from the R programming environment
 * [TongZhou2017/itol.toolkit](https://github.com/TongZhou2017/itol.toolkit) - Helper Functions for Interactive Tree Of Life (iTOL)
 * [YosefLab/VISION](https://github.com/YosefLab/VISION) - Signature Analysis and Visualization for Single-Cell RNA-seq
+* [dynverse/dyno](https://github.com/dynverse/dyno) - Inferring, interpreting and visualising trajectories using a streamlined set of packages 🦕
 * [moodymudskipper/typed](https://github.com/moodymudskipper/typed) - Support Types for Variables, Arguments, and Return Values
-* [neurorestore/Libra](https://github.com/neurorestore/Libra)
 * [eddelbuettel/anytime](https://github.com/eddelbuettel/anytime) - Anything to POSIXct or Date Converter
 * [RLesur/Rcade](https://github.com/RLesur/Rcade) - Games to procrastinate with RStudio
 * [trevorld/r-optparse](https://github.com/trevorld/r-optparse) - command-line optional argument parser
@@ -1592,7 +1595,8 @@ A curated list of awesome R frameworks, libraries and software.
 * [tidyverse/hms](https://github.com/tidyverse/hms) - A simple class for storing time-of-day values
 * [HenrikBengtsson/Wishlist-for-R](https://github.com/HenrikBengtsson/Wishlist-for-R) - Features and tweaks to R that I and others would love to see - feel free to add yours!
 * [leonawicz/tabr](https://github.com/leonawicz/tabr) - R package: tabr. Notation-based and tidy music data analysis and transcription.
+* [maju116/rplatypus](https://github.com/maju116/rplatypus) - Deep learning for medical images in R: semantic and instance segmentation, object detection, 2D and 3D, DICOM and NIfTI, one specification.
 * [coolbutuseless/tickle](https://github.com/coolbutuseless/tickle) - Easily create UIs in base R
 * [richfitz/storr](https://github.com/richfitz/storr) - :package: Object cacher for R
 * [hadley/secure](https://github.com/hadley/secure) - Secure private R data in public packages
-* [maju116/rplatypus](https://github.com/maju116/rplatypus) - R package for object detection and image segmentation.
+* [facebookincubator/GeoLift](https://github.com/facebookincubator/GeoLift) - GeoLift is an end-to-end geo-experimental methodology based on Synthetic Control Methods used to measure the true incremental effect (Lift) of ad campaign.
